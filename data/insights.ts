@@ -192,12 +192,13 @@ export const insights: Insight[] = [
     ],
     "cta": "Plan your Shopify launch.",
     "published": "2026-11-26",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "reader": "For ecommerce teams planning their next investment.",
     "sections": [
       {
         "id": "scope",
         "title": "Estimate against the type of build",
+        "link": ["Plan the migration with our WooCommerce to Shopify checklist", "/insights/woocommerce-to-shopify-migration-checklist"],
         "paragraphs": [
           "For a straightforward store, decide on a theme, prepare product content and agree payment and shipping early. For a custom storefront, allow time to agree the layouts, build reusable sections and review the mobile experience. Complex builds add dependencies such as catalogue migration, multi-market configuration or fulfilment integrations."
         ]
@@ -492,6 +493,7 @@ export const insights: Insight[] = [
       {
         "id": "start-with-a-decision",
         "title": "Start with a decision, not a score",
+        "link": ["Run the free ecommerce CRO audit", "/tools/cro-audit"],
         "paragraphs": [
           "Choose the question the audit needs to answer. For example: are mobile visitors unable to choose a variant, or do they leave after discovering delivery costs? A useful audit links a specific observation to a proposed change and a way to check it.",
           "Use one issue record: affected page and device; evidence; likely customer obstacle; proposed change; owner; effort; acceptance check. This makes a backlog reviewable without pretending that every design preference is a conversion problem."
@@ -500,6 +502,7 @@ export const insights: Insight[] = [
       {
         "id": "measurement",
         "title": "Check that the funnel describes real behaviour",
+        "link": ["See what the automated CRO audit checks", "/tools/cro-audit/methodology"],
         "paragraphs": [
           "Confirm how product views, add-to-cart, checkout starts and completed orders are measured. Check duplicate events and compare reported orders with the trading system before interpreting a drop-off. Use aggregated reports and access controls rather than exporting customer details into an audit document.",
           "Review mobile and desktop separately, then look at landing pages and traffic sources. A campaign sending visitors to the wrong product can look like a page problem. Note promotions, stock-outs and delivery changes alongside the measurement window."

@@ -8,7 +8,7 @@
     },
     {
       "path": "/about",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/cascon",
@@ -136,7 +136,7 @@
     },
     {
       "path": "/tools/cro-audit/methodology",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/work",
@@ -176,11 +176,11 @@
       "dateSource": "lib/seo.ts"
     },
     "/about": {
-      "fingerprint": "59ca466692a5bd8f465459e4520f133db2dbb63cabfb4bb0cdaf7a6eccbf658a",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:18:53.100Z",
+      "fingerprint": "aedc0a3f6ebeec2b1cc6ba66456834a80fa3d58109a1aace86e5192656e610e8",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T09:19:48.502Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/constants.ts"
+      "dateSource": "app/about/page.tsx"
     },
     "": {
       "fingerprint": "ec63e03d5756d676839e4f09574c297c663c81fad8f3a40d3fd73a8235a437ef",
@@ -232,11 +232,11 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/insights/shopify-cro-audit-methodology": {
-      "fingerprint": "9c4eb4305832e3dfda5794dc1c312b200812089ad64f918e0f3e5440e20c3a98",
+      "fingerprint": "c6f39d2e1ccb938f7c0b76423cf362a3f0158dbc97141c25c0c4bb3b795947ef",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T09:19:31.286Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "dateSource": "data/insights-2027.ts"
     },
     "/insights/woocommerce-to-shopify-migration-checklist": {
       "fingerprint": "8ba61ccc5593e7a9c6eb23d0a8b187c30b00c18964f477a403b7c20f3a33b7a0",
@@ -351,11 +351,11 @@
       "dateSource": "data/insights.ts"
     },
     "/insights/how-long-to-build-shopify-store": {
-      "fingerprint": "f1ea4e9ebe21579b350da3afa361124cdcdaf1629838495b08b5aa74081486b7",
+      "fingerprint": "e8c6a8529ac33d09140c9ded33a36dfce64fbb683e8696645dee278a4d54566a",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T09:19:31.286Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "dateSource": "data/insights-2027.ts"
     },
     "/insights/shopify-redesign-vs-cro": {
       "fingerprint": "a243b73c011cb8e1d09edd4f27ed224b05737478cd211d2f91a010a47b042380",
@@ -393,11 +393,11 @@
       "dateSource": "data/insights.ts"
     },
     "/tools/cro-audit/methodology": {
-      "fingerprint": "72a7b0bdd7cd19b077fbf5b7f6e3f047ad9ca0eb5eda54f43ba17a5d8d87693f",
-      "lastModified": "2026-11-28",
-      "sourceModifiedAt": "2026-11-27T20:48:09.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "lib/cro/model.ts"
+      "fingerprint": "530354ae50e79f236540116ce823a7bd54b199706dec5218076b1bafd0066833",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T09:20:03.630Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "app/tools/cro-audit/methodology/page.tsx"
     },
     "/tools/cro-audit": {
       "fingerprint": "e58625d0db84e018c240dd104e23db02ef71f68bbd75a95188a519bb247d3c96",
@@ -414,25 +414,25 @@
       "dateSource": "data/insights.ts"
     },
     "/insights/d2c-website-development-cost-india": {
-      "fingerprint": "653b5ddbd4744436db09f5a2035df5422a02967a3bc5c2361de914b8e86ff4e7",
+      "fingerprint": "b42dd892ffa62a593a7252e4bcb02bd33ee28a90c626a58814a3e2384bde255a",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T09:19:31.286Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "dateSource": "data/insights-2027.ts"
     },
     "/insights/ecommerce-conversion-rate-optimization-guide": {
-      "fingerprint": "e41e83bb15782feefaecd80dbf453b1f0890d898408c0751d5994c5b8f32d770",
+      "fingerprint": "fbedcd8c81e7d7dab9ac53b0e5e30a4fa23ff8d49171d175132cd6492ac316f0",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T09:19:31.286Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "dateSource": "data/insights-2027.ts"
     },
     "/insights/ecommerce-ux-trends": {
-      "fingerprint": "61711c92db22154c5953f9dc7afc44a3b9060a88c9f6da2a13e3814c95f4d39c",
+      "fingerprint": "e40530794d57edcab41ad003c2fe08fa29f05cc476811b3f36cfd2d7eaeb9482",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T09:19:31.286Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "dateSource": "data/insights-2027.ts"
     },
     "/insights/how-to-choose-shopify-development-agency": {
       "fingerprint": "552871b98543a0c904367db08bc9748365b8adb908d47f5f1f73262c56268f05",

@@ -43,6 +43,7 @@ for (const path of paths) {
   console.log('PASS', path || '/', title);
 }
 const internalLinks = new Set();
+const contentDestinations = new Set();
 for (const [path, document] of documents) {
   const ids = [...document.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
   assert.equal(new Set(ids).size, ids.length, path + ' contains duplicate IDs');
@@ -50,6 +51,13 @@ for (const [path, document] of documents) {
     const url = new URL(match[1].replaceAll('&amp;', '&'), new URL(path, base));
     if (url.origin !== new URL(base).origin) continue;
     internalLinks.add(url.pathname + url.hash);
+  }
+  const main = document.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? '';
+  for (const match of main.matchAll(/<a[^>]+href="([^"]+)"/g)) {
+    const url = new URL(match[1].replaceAll('&amp;', '&'), new URL(path, base));
+    if (url.origin === new URL(base).origin && url.pathname !== path) {
+      contentDestinations.add(url.pathname);
+    }
   }
 }
 for (const target of internalLinks) {
@@ -59,6 +67,10 @@ for (const target of internalLinks) {
   if (url.hash) assert.ok(document.includes('id="' + decodeURIComponent(url.hash.slice(1)) + '"'), 'Missing anchor ' + target);
 }
 console.log('PASS', internalLinks.size, 'internal destinations and project/service anchors');
+for (const path of paths) {
+  assert.ok(contentDestinations.has(path || '/'), 'No link from another page’s main content to ' + (path || '/'));
+}
+console.log('PASS incoming main-content links for all', paths.length, 'canonical pages');
 const robot = await (await fetch(base+'/robots.txt')).text();
 assert.ok(robot.includes('OAI-SearchBot') && robot.includes(canonical+'/sitemap.xml'));
 const sitemap = await (await fetch(base+'/sitemap.xml')).text();
