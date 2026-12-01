@@ -28,6 +28,7 @@ export default function MethodologyPage() {
       </section>
       <section><h2>What takes a closer look</h2>
         <p>Someone needs to try the store to judge how easy it feels on a phone or how checkout works. Understanding sales takes real customer and order information. The free scan never places an order.</p>
+        <p>Use the <Link className={styles.back} href="/insights/shopify-cro-audit-methodology">Shopify CRO checklist</Link> for a hands-on review of the mobile buying journey, checkout and measurement.</p>
       </section>
       <details className={styles.trace}>
         <summary>Questions for a hands-on review</summary>
@@ -42,6 +43,7 @@ export default function MethodologyPage() {
       <section><h2>Your report</h2>
         <p>You can receive three free reports per day. Your allowance resets at midnight UTC. A store that declines a visit does not use one of your three reports. We reuse results for up to 24 hours.</p>
         <p>You can read and save the summary without giving us an email address. If you choose a consultation, we pass your store address and a short summary to the booking page.</p>
+        <p>See our <Link className={styles.back} href="/privacy-policy">privacy policy</Link> for details about contact information and scheduling.</p>
         <Link className={styles.back} href="/tools/cro-audit">Run a free scan</Link>
       </section>
     </article>

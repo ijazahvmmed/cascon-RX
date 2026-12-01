@@ -70,7 +70,8 @@ export const insights2027: Insight[] = [
     ],
     "relatedArticles": [
       "shopify-website-development-cost-india",
-      "reduce-rto-indian-d2c-brands"
+      "reduce-rto-indian-d2c-brands",
+      "how-to-choose-shopify-development-agency"
     ],
     "sections": [
       {
@@ -129,7 +130,8 @@ export const insights2027: Insight[] = [
     ],
     "relatedArticles": [
       "indian-shopify-storefronts-50-store-study",
-      "ecommerce-conversion-rate-optimization-guide"
+      "ecommerce-conversion-rate-optimization-guide",
+      "ai-search-optimization-shopify"
     ],
     "sections": [
       {
@@ -306,7 +308,8 @@ export const insights2027: Insight[] = [
     ],
     "relatedArticles": [
       "shopify-cro-audit-methodology",
-      "shopify-redesign-vs-cro"
+      "shopify-redesign-vs-cro",
+      "reduce-rto-indian-d2c-brands"
     ],
     "sections": [
       {
