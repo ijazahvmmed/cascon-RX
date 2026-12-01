@@ -48,8 +48,8 @@ export const insights: Insight[] = [
     "slug": "shopify-website-development-cost-india",
     "title": "Shopify Website Development Cost in India in 2027",
     "seoTitle": "Shopify Website Development Cost in India (2027)",
-    "summary": "For a small D2C brand, Cascon’s published India planning ranges start at ₹60,000–₹1,50,000 for a configured theme and ₹1,50,000–₹4,00,000 for a growth build with custom sections. Compare build scope and recurring costs before signing a quote.",
-    "description": "Compare Cascon’s Shopify build ranges in India, from configured themes to custom development. See what changes the quote and how to budget for running costs.",
+    "summary": "Cascon’s 2027 planning ranges in India are ₹60,000–₹1,50,000 for a configured Shopify theme, ₹1,50,000–₹4,00,000 for a growth build and from ₹4,00,000 for complex custom development.",
+    "description": "Budget ₹60,000–₹1,50,000 for a configured Shopify theme in India. Compare 2027 build ranges, scope and first-year running costs before requesting a quote.",
     "category": "Shopify budgets",
     "relatedServices": [
       "shopify-development"
@@ -121,6 +121,19 @@ export const insights: Insight[] = [
             ]
           ]
         }
+      },
+      {
+        "id": "quote-checklist",
+        "title": "Compare two quotes on the same scope",
+        "paragraphs": [
+          "Ask both teams to price the same catalogue, templates and launch checks. A quote for setting up a theme with supplied product data can be materially different from a quote that includes catalogue cleanup, migration and custom merchandising. Treat any excluded work as a separate budget line."
+        ],
+        "checks": [
+          ["Templates", "List the product, collection and landing page layouts, along with custom sections and revision rounds."],
+          ["Catalogue and migration", "Agree on product and variant counts, data cleanup, redirects and who supplies the media and copy."],
+          ["Launch and support", "Confirm which payment and shipping routes are tested, how the store is handed over and how long launch support lasts."]
+        ],
+        "link": ["See what Cascon’s Shopify development service covers", "/services/shopify-development"]
       },
       {
         "id": "quote",
@@ -388,10 +401,10 @@ export const insights: Insight[] = [
   },
   {
     "slug": "3d-virtual-showroom-shopify",
-    "title": "3D Virtual Showrooms on Shopify: A Guide for Fashion Brands",
-    "seoTitle": "3D Virtual Showrooms on Shopify",
-    "summary": "A virtual showroom gives shoppers an optional way to explore products in context. Start with a discovery task, preserve ordinary shopping links and test loading and accessibility on real devices.",
-    "description": "A virtual showroom gives shoppers an optional way to explore products in context. Start with a discovery task, preserve ordinary shopping links and test loading and accessibility on real devices.",
+    "title": "3D Virtual Showrooms for Retailers on Shopify",
+    "seoTitle": "3D Virtual Showrooms for Retailers on Shopify",
+    "summary": "A 3D virtual showroom lets retail shoppers browse products in a digital space and open the regular Shopify product pages to buy. See how Bekid’s shopper journey works and what to scope for a pilot.",
+    "description": "Learn how Shopify retailers can scope a 3D virtual showroom, connect displays to product pages and test mobile access. See the Bekid storefront example.",
     "category": "Immersive commerce",
     "relatedServices": [
       "shopify-development"
@@ -402,7 +415,7 @@ export const insights: Insight[] = [
     ],
     "cta": "Discuss a virtual showroom for your store.",
     "published": "2026-11-26",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "reader": "For ecommerce teams planning their next investment.",
     "sections": [
       {
@@ -418,6 +431,14 @@ export const insights: Insight[] = [
         "link": ["See the Bekid showroom case study", "/work/bekid"],
         "paragraphs": [
           "Shopify supports 3D models as product media. A whole showroom needs a separate experience design and a clear mapping from scene hotspots to product or collection URLs. Assign ownership of that mapping so changes to products, availability and launches are reflected. Keep the normal catalogue, search and cart available."
+        ]
+      },
+      {
+        "id": "pilot",
+        "title": "Start with one collection and a clear buying path",
+        "paragraphs": [
+          "Choose a collection where context matters, such as a coordinated outfit or a furniture range that shoppers need to see together. Start with one scene and a short list of products. For each display, record the product destination, who updates it and what should happen if the item is discontinued.",
+          "Bekid’s Shopify theme illustrates the route from display to product, with controls to open the cart or exit to ordinary shopping. For a pilot, record scene opens, clicks to product pages and completion of the discovery task. Review those alongside mobile loading and maintenance effort before expanding."
         ]
       },
       {

@@ -21,6 +21,7 @@ export interface CityPage {
   otherClients?: string;
   currencies: PriceCurrency[];
   pricingIntro: string;
+  pricingGuide?: { label: string; href: string };
   tiers: string[][];
   faqs: string[][];
   services: string[];
@@ -41,9 +42,9 @@ export const cityPages: CityPage[] = [
     region: 'Dubai',
     country: 'United Arab Emirates',
     countryCode: 'AE',
-    title: 'Shopify & Ecommerce Development in Dubai',
-    description: 'Shopify and ecommerce website development in Dubai: Arabic and RTL stores, Tabby and Tamara, AED pricing. Cascon Digital, Tower Plaza, Sheikh Zayed Road.',
-    intro: 'Cascon Digital builds Shopify stores for brands selling in the UAE and the wider GCC, from our office on Sheikh Zayed Road. We plan the store around how UAE customers actually buy: in Arabic and English, on mobile, with buy-now-pay-later and fast local delivery.',
+    title: 'Shopify Website Design & Development in Dubai',
+    description: 'Shopify website design and development in Dubai for UAE and GCC brands. Compare AED build costs and scope Arabic storefronts, mobile checkout and local delivery.',
+    intro: 'Cascon Digital designs and builds Shopify stores for brands selling in the UAE and the wider GCC from our office on Sheikh Zayed Road. We plan the mobile shopping journey, Arabic and English storefronts, payment options and local delivery together.',
     office: 'coventry',
     marketTitle: 'Built for how the UAE buys.',
     marketIntro: 'A UAE store needs more than a translated theme. These are the parts we plan for from the first workshop.',
@@ -54,17 +55,19 @@ export const cityPages: CityPage[] = [
       ['Delivery that matches the promise', 'Same-day and next-day delivery options, delivery zones across the Emirates and courier integrations, with the delivery promise shown clearly on product and cart pages.'],
     ],
     projects: ['lumy-dates'],
-    projectsIntro: 'Shopify development and creative work for brands selling in the UAE.',
+    projectsIntro: 'Explore our ecommerce work for Lumy Dates, a UAE brand selling date products online.',
     workHeading: 'Work for UAE brands.',
     otherClients: 'We also run performance marketing and content for UAE businesses including Clipston Elevators, Clipston Engineering, Benair HVAC and Pureline Fiberglass.',
     currencies: AED_USD,
     pricingIntro: 'Typical ranges for a Shopify store build. Shopify plan, theme and app subscriptions are billed separately. You get a fixed quote after a scoping call.',
+    pricingGuide: { label: 'Read the 2027 Dubai Shopify cost guide', href: '/insights/shopify-website-development-cost-dubai' },
     tiers: [
       ['Starter store', 'A configured Shopify theme in English and Arabic, up to about 100 products, Tabby or Tamara, delivery setup and launch checks. Typically 3 to 5 weeks.', 'AED 6,000 – 12,000', '$1,650 – $3,250'],
       ['Growth store', 'Custom sections, up to about 1,000 products, GCC markets, reviews, email flows and analytics. Typically 6 to 10 weeks.', 'AED 12,000 – 30,000', '$3,250 – $8,200'],
       ['Custom build', 'Custom Liquid development, integrations with ERP or delivery systems, B2B pricing or a Shopify Plus setup. Scoped after discovery.', 'From AED 30,000', 'From $8,200'],
     ],
     faqs: [
+      ['Can you redesign an existing Shopify store in Dubai?', 'Yes. We review the mobile buying journey, theme and catalogue first. The scope can cover product and collection templates, Arabic layouts, delivery messaging and existing app integrations. Before launch, we check payment, fulfillment and redirects for any URLs that change.'],
       ['How much does a Shopify website cost in Dubai?', 'Most UAE Shopify builds fall between AED 6,000 and AED 30,000, excluding VAT. Arabic RTL support, the number of products, GCC markets and custom integrations decide where a store sits in that range. Shopify, theme and app subscriptions are separate.'],
       ['Can my Shopify store be in Arabic?', 'Yes. Shopify supports Arabic, and we set up a right-to-left layout so the Arabic store reads naturally. We check theme support for RTL and test checkout in both languages before launch.'],
       ['Do you support Tabby and Tamara?', 'Yes, we integrate Tabby and Tamara buy-now-pay-later alongside card payments. Approval is decided by each provider, so we start the applications early in the project.'],

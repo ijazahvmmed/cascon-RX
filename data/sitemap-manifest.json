@@ -28,7 +28,7 @@
     },
     {
       "path": "/insights/3d-virtual-showroom-shopify",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/ai-search-optimization-shopify",
@@ -120,15 +120,15 @@
     },
     {
       "path": "/shopify-agency/bangalore",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/shopify-agency/dubai",
-      "lastModified": "2026-11-23"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/shopify-agency/kerala",
-      "lastModified": "2026-11-23"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/tools/cro-audit",
@@ -148,7 +148,7 @@
     },
     {
       "path": "/work/bekid",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/work/citysky-builders",
@@ -211,9 +211,9 @@
       "dateSource": "lib/seo.ts"
     },
     "/insights": {
-      "fingerprint": "5bd8498dd7447b3dd281b88b65fa0df0f3ed600f129eb597e956b905b6a8dc8f",
+      "fingerprint": "251d1700da36692be2031ae9710e8500b0cb786db6bb69864dd57afef12b1f8d",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T08:27:45.766Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
     },
@@ -267,9 +267,9 @@
       "dateSource": "data/insights.ts"
     },
     "/services/shopify-development": {
-      "fingerprint": "d018e488c51085e6f4ce7ebd7221b14a75db18a38999f0ff25a86a99d75df1ec",
+      "fingerprint": "7b02a3ad816ea7b19c3835dcef444ee8b217209c4f44c8ed68aab7fdb73ffd31",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T08:27:45.766Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
     },
@@ -323,30 +323,30 @@
       "dateSource": "data/insights.ts"
     },
     "/shopify-agency/bangalore": {
-      "fingerprint": "0b299969e168bf53d72e69b3781b286fa65154b4bb1d9d8f2999539d6214edb7",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:18:53.100Z",
+      "fingerprint": "01c2630c3da42d847f649405513d696d1c5a2fced7115838b03ce8acc3d60f2a",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T08:27:45.765Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/constants.ts"
+      "dateSource": "app/shopify-agency/[city]/page.tsx"
     },
     "/shopify-agency/dubai": {
-      "fingerprint": "8bdedb3259231f3e1597c1e0d1690230abe83125317a0fc709c2a2fba9576fc5",
-      "lastModified": "2026-11-23",
-      "sourceModifiedAt": "2026-11-23T13:04:13.881Z",
+      "fingerprint": "9f54344cbf95e3e88a3c90d1f4768255ea1a8bc92da63bfb2294173df793be94",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T08:27:45.765Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "app/shopify-agency/[city]/page.tsx"
     },
     "/shopify-agency/kerala": {
-      "fingerprint": "ba625dccd4b674b0d38af18dd2075a15031be4ab961acfcf2afd25d8a86def28",
-      "lastModified": "2026-11-23",
-      "sourceModifiedAt": "2026-11-23T13:08:09.684Z",
+      "fingerprint": "c00182e4e3b66e57c7987d117910911f5aad52679f531646ec14c3086b42d2d1",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T08:27:45.765Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "app/shopify-agency/[city]/page.tsx"
     },
     "/insights/3d-virtual-showroom-shopify": {
-      "fingerprint": "e417652d73c31db645e23ad5ad079587002095c115341920816fcb6b756ec801",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:35:16.797Z",
+      "fingerprint": "4da1e90cbd527e15f3395c8b2c24d0ec64ca785349234faa5d73ef46d0fcaf99",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T08:27:45.766Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
     },
@@ -365,9 +365,9 @@
       "dateSource": "data/insights.ts"
     },
     "/insights/shopify-website-development-cost-india": {
-      "fingerprint": "d6a1facc71a606b0e1cea126b7c48be0acbbaa709fcc93998185e4ac3a7f727d",
+      "fingerprint": "c1e914f7c87756792eb2f4523f03fb72c268da8a55ecf4d42fe5d413e62ba87b",
       "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "sourceModifiedAt": "2026-12-01T08:27:45.766Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
     },
@@ -379,11 +379,11 @@
       "dateSource": "data/insights.ts"
     },
     "/work/bekid": {
-      "fingerprint": "420efd84d484e0446a24baf7061cfcd504fa7a621a284625b6d853fe71094ce8",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:35:16.798Z",
+      "fingerprint": "84a627c9644507cf26439cf8b1459e3ff87a9c6e3a4150ab0466b97cbdb32505",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T08:27:45.766Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/work/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/insights/indian-shopify-storefronts-50-store-study": {
       "fingerprint": "dfa3c8e6043a20b7bf89db6a8dabb0edaa69040343ce3ec95bdf14e31b6f82c1",
