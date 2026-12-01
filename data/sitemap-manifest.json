@@ -400,9 +400,9 @@
       "dateSource": "lib/cro/model.ts"
     },
     "/tools/cro-audit": {
-      "fingerprint": "468489bb4c623bc4546710e1c82f1dcd27e09d2802494caed0ffdcd89ec2b67e",
+      "fingerprint": "e58625d0db84e018c240dd104e23db02ef71f68bbd75a95188a519bb247d3c96",
       "lastModified": "2026-11-28",
-      "sourceModifiedAt": "2026-11-28T13:15:51.000Z",
+      "sourceModifiedAt": "2026-11-28T13:03:36.000Z",
       "dateBasis": "git-content-commit",
       "dateSource": "app/tools/cro-audit/scanner.tsx"
     },
