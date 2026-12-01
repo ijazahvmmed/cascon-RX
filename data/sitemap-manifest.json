@@ -24,39 +24,67 @@
     },
     {
       "path": "/insights",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/3d-virtual-showroom-shopify",
       "lastModified": "2026-11-26"
     },
     {
+      "path": "/insights/ai-search-optimization-shopify",
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/insights/d2c-website-development-cost-india",
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/insights/ecommerce-conversion-rate-optimization-guide",
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/insights/ecommerce-ux-trends",
+      "lastModified": "2026-12-01"
+    },
+    {
       "path": "/insights/how-long-to-build-shopify-store",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/insights/how-to-choose-shopify-development-agency",
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/indian-shopify-storefronts-50-store-study",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/insights/reduce-rto-indian-d2c-brands",
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/shopify-cro-audit-methodology",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/shopify-redesign-vs-cro",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
+    },
+    {
+      "path": "/insights/shopify-website-development-cost-dubai",
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/shopify-website-development-cost-india",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/woocommerce-to-shopify-migration-checklist",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/insights/woocommerce-vs-shopify",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/privacy-policy",
@@ -68,7 +96,7 @@
     },
     {
       "path": "/services/ai-product-photography",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/services/ai-video-production",
@@ -76,19 +104,19 @@
     },
     {
       "path": "/services/shopify-cro",
-      "lastModified": "2026-11-27"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/services/shopify-development",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/services/shopify-redesign",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/services/woocommerce-to-shopify",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/shopify-agency/bangalore",
@@ -116,7 +144,7 @@
     },
     {
       "path": "/work/bagus",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     },
     {
       "path": "/work/bekid",
@@ -136,7 +164,7 @@
     },
     {
       "path": "/work/slept-club",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-01"
     }
   ],
   "history": {
@@ -183,11 +211,11 @@
       "dateSource": "lib/seo.ts"
     },
     "/insights": {
-      "fingerprint": "6213b450795ceeeb72fb9e448ea99bfe9389e28dd3b7ae64e6efb3082bff12f9",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T16:33:59.358Z",
+      "fingerprint": "5bd8498dd7447b3dd281b88b65fa0df0f3ed600f129eb597e956b905b6a8dc8f",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/benchmark-insight.ts"
+      "dateSource": "data/insights.ts"
     },
     "/work": {
       "fingerprint": "925cc236bf36b32c255b5b89514b785de77b15d89b0033ca85b0ff4b3931cf4b",
@@ -204,25 +232,25 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/insights/shopify-cro-audit-methodology": {
-      "fingerprint": "a6fa11780a0ebf1e434c518c46dac52088979b4cc50732f1d41f8ab3d537c9f1",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:21:53.205Z",
+      "fingerprint": "9c4eb4305832e3dfda5794dc1c312b200812089ad64f918e0f3e5440e20c3a98",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/insights/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/insights/woocommerce-to-shopify-migration-checklist": {
-      "fingerprint": "9af957406c2f1a209a798783e13607008c1cfda784470ea3880316125f691d36",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:21:53.205Z",
+      "fingerprint": "8ba61ccc5593e7a9c6eb23d0a8b187c30b00c18964f477a403b7c20f3a33b7a0",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/insights/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/services/ai-product-photography": {
-      "fingerprint": "07afbe4ca4b7146669e4593281d3b6d736eb085bc3778dd5de413efa82af0828",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:21:53.203Z",
+      "fingerprint": "512dda6f4c415fda265a4385408ddc4e1afc1329e71b6dd259602c41ed817543",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/services/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/services/ai-video-production": {
       "fingerprint": "3c2dfab36986f70defe86e0d1140b9048ad25e10d31de5703475c074be539578",
@@ -232,39 +260,39 @@
       "dateSource": "app/services/[slug]/page.tsx"
     },
     "/services/shopify-cro": {
-      "fingerprint": "e19036a1e5470838e774600505a6136941a32d3542663886a2ac72074942ae99",
-      "lastModified": "2026-11-27",
-      "sourceModifiedAt": "2026-11-27T18:16:21.237Z",
+      "fingerprint": "a2333eb3c70de12dbd1a9f06b85a717122237fb70996d80b5ccc6c30e22db9b4",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/services/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/services/shopify-development": {
-      "fingerprint": "6f2d03613a8823aa2de9fcb19f3a601cce61c9d94a4c160b6b9f2ff7fed47e3f",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T16:33:59.358Z",
+      "fingerprint": "d018e488c51085e6f4ce7ebd7221b14a75db18a38999f0ff25a86a99d75df1ec",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/benchmark-insight.ts"
+      "dateSource": "data/insights.ts"
     },
     "/services/shopify-redesign": {
-      "fingerprint": "f18fd3bde695a5eb0445df129333c94609e985a366eb1a69ef7f9b0b8da973f9",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:21:53.203Z",
+      "fingerprint": "4fc6aafe936393f668bdb4456daf8c8620a59504ded646b96e6c48a4c8d18f01",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/services/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/services/woocommerce-to-shopify": {
-      "fingerprint": "9bd1e16ba35137631bbc5a444b556088e5fb50023b7d2f1a80a1189994b3d2d2",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T14:52:12.029Z",
+      "fingerprint": "4fe7e3dc96e40fd4bcca1297d6d75aa587896d458b0987b92a4b6ab8f5ea8d35",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
     },
     "/work/bagus": {
-      "fingerprint": "0a69d38761b2871599514ed1d83224127ef5172769bc5be351b8a116aeec1fed",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:18:53.100Z",
+      "fingerprint": "01902478224dcaea6a0c7b0bbbf1997d1a8a489550a2d85275df7d1f2a9f3eb0",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/constants.ts"
+      "dateSource": "data/insights.ts"
     },
     "/work/citysky-builders": {
       "fingerprint": "ec4a3b17308c8327ab53854fc9a4ffdbe8ab76a25e7b73a67ed3bf3288f4d9ad",
@@ -288,11 +316,11 @@
       "dateSource": "app/work/[slug]/page.tsx"
     },
     "/work/slept-club": {
-      "fingerprint": "fd6703befc1ec6f70e71e3bfe7e7bc63bf4dfcff7b32f81d5001ef0e78acb387",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:18:53.100Z",
+      "fingerprint": "be0ca91f763cf78968597816b03be7d50a9f2be921b817a5818058101ed196ce",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/constants.ts"
+      "dateSource": "data/insights.ts"
     },
     "/shopify-agency/bangalore": {
       "fingerprint": "0b299969e168bf53d72e69b3781b286fa65154b4bb1d9d8f2999539d6214edb7",
@@ -323,30 +351,30 @@
       "dateSource": "data/insights.ts"
     },
     "/insights/how-long-to-build-shopify-store": {
-      "fingerprint": "dcfa23b5be479d6dcfa5fa6974d2d6a51059914a1c54e8c46f229c241a7648b7",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:21:53.205Z",
+      "fingerprint": "f1ea4e9ebe21579b350da3afa361124cdcdaf1629838495b08b5aa74081486b7",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/insights/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/insights/shopify-redesign-vs-cro": {
-      "fingerprint": "ad89558dcfc30415eed204fd5005889b6577657eb3358fdb8b125993c66a1ec5",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:21:53.205Z",
+      "fingerprint": "a243b73c011cb8e1d09edd4f27ed224b05737478cd211d2f91a010a47b042380",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/insights/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/insights/shopify-website-development-cost-india": {
-      "fingerprint": "32b3862c19012153215f7b2ed17571c2984e96fe5c172c355d11adb33fe3a4af",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T16:33:59.360Z",
+      "fingerprint": "d6a1facc71a606b0e1cea126b7c48be0acbbaa709fcc93998185e4ac3a7f727d",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/insights/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/insights/woocommerce-vs-shopify": {
-      "fingerprint": "20fec6dc5fd0114cd5af8f520a80b7b2afec4aa11a53002cb62288e283c2d2e8",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:22:49.691Z",
+      "fingerprint": "b3ef8b5277e72941e07dba2173139b7d82c39df4df74c26d6dc2e37569493c01",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
     },
@@ -358,11 +386,11 @@
       "dateSource": "app/work/[slug]/page.tsx"
     },
     "/insights/indian-shopify-storefronts-50-store-study": {
-      "fingerprint": "5e88b5dfb31bd68f38d810ad1ee02372194906f7e66574632bf2aad487b89bf9",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T16:33:59.360Z",
+      "fingerprint": "dfa3c8e6043a20b7bf89db6a8dabb0edaa69040343ce3ec95bdf14e31b6f82c1",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/insights/[slug]/page.tsx"
+      "dateSource": "data/insights.ts"
     },
     "/tools/cro-audit/methodology": {
       "fingerprint": "72a7b0bdd7cd19b077fbf5b7f6e3f047ad9ca0eb5eda54f43ba17a5d8d87693f",
@@ -372,11 +400,60 @@
       "dateSource": "lib/cro/model.ts"
     },
     "/tools/cro-audit": {
-      "fingerprint": "e58625d0db84e018c240dd104e23db02ef71f68bbd75a95188a519bb247d3c96",
+      "fingerprint": "468489bb4c623bc4546710e1c82f1dcd27e09d2802494caed0ffdcd89ec2b67e",
       "lastModified": "2026-11-28",
-      "sourceModifiedAt": "2026-11-28T13:03:36.000Z",
+      "sourceModifiedAt": "2026-11-28T13:15:51.000Z",
       "dateBasis": "git-content-commit",
       "dateSource": "app/tools/cro-audit/scanner.tsx"
+    },
+    "/insights/ai-search-optimization-shopify": {
+      "fingerprint": "9bbd7593a4f32ee857eff355c760cdbfb90a2e946a1596a7f10a17315ff3ebd8",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
+    },
+    "/insights/d2c-website-development-cost-india": {
+      "fingerprint": "653b5ddbd4744436db09f5a2035df5422a02967a3bc5c2361de914b8e86ff4e7",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
+    },
+    "/insights/ecommerce-conversion-rate-optimization-guide": {
+      "fingerprint": "e41e83bb15782feefaecd80dbf453b1f0890d898408c0751d5994c5b8f32d770",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
+    },
+    "/insights/ecommerce-ux-trends": {
+      "fingerprint": "61711c92db22154c5953f9dc7afc44a3b9060a88c9f6da2a13e3814c95f4d39c",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
+    },
+    "/insights/how-to-choose-shopify-development-agency": {
+      "fingerprint": "552871b98543a0c904367db08bc9748365b8adb908d47f5f1f73262c56268f05",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
+    },
+    "/insights/reduce-rto-indian-d2c-brands": {
+      "fingerprint": "d67d109d4bff9688454be58689710f324d5caea345500df5947a949648796fa1",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
+    },
+    "/insights/shopify-website-development-cost-dubai": {
+      "fingerprint": "cd5dddaee682d8ce89a4a79b922a5846a17a0088c5d5ce16730993599e7a8168",
+      "lastModified": "2026-12-01",
+      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
     }
   },
   "excluded": []

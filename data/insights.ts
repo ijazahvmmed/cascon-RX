@@ -1,4 +1,5 @@
 import { benchmarkInsight } from './benchmark-insight';
+import { insights2027 } from './insights-2027';
 
 export interface InsightSection {
   id: string;
@@ -41,11 +42,12 @@ export interface Insight {
 }
 
 export const insights: Insight[] = [
+  ...insights2027,
   benchmarkInsight,
   {
     "slug": "shopify-website-development-cost-india",
-    "title": "Shopify Website Development Cost in India",
-    "seoTitle": "Shopify Website Development Cost in India",
+    "title": "Shopify Website Development Cost in India in 2027",
+    "seoTitle": "Shopify Website Development Cost in India (2027)",
     "summary": "For a small D2C brand, Cascon’s published India planning ranges start at ₹60,000–₹1,50,000 for a configured theme and ₹1,50,000–₹4,00,000 for a growth build with custom sections. Compare build scope and recurring costs before signing a quote.",
     "description": "Compare Cascon’s Shopify build ranges in India, from configured themes to custom development. See what changes the quote and how to budget for running costs.",
     "category": "Shopify budgets",
@@ -57,11 +59,13 @@ export const insights: Insight[] = [
     ],
     "relatedArticles": [
       "how-long-to-build-shopify-store",
-      "indian-shopify-storefronts-50-store-study"
+      "indian-shopify-storefronts-50-store-study",
+      "d2c-website-development-cost-india",
+      "shopify-website-development-cost-dubai"
     ],
     "cta": "Discuss your Shopify project.",
     "published": "2026-11-26",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "reader": "For ecommerce teams planning their next investment.",
     "sections": [
       {
@@ -94,7 +98,8 @@ export const insights: Insight[] = [
         "title": "Separate the build from running costs",
         "paragraphs": [
           "Ask for one-time design, development and migration fees separately from Shopify subscriptions, premium themes, paid apps and launch support. Include payment processing, fulfilment tools and ongoing maintenance in your operating budget.",
-          "Compare the first year by adding the one-time build and launch items to twelve months of recurring charges, then adding expected usage-based fees under the same order-volume assumption for every quote. Watch for annual billing, app usage tiers and renewal terms. For a 2027 launch, verify Shopify India pricing and the fees for your selected payment provider before committing."
+          "Compare the first year by adding the one-time build and launch items to twelve months of recurring charges, then adding expected usage-based fees under the same order-volume assumption for every quote. Watch for annual billing, app usage tiers and renewal terms. For a 2027 launch, verify Shopify India pricing and the fees for your selected payment provider before committing.",
+          "For example, a ₹1,20,000 build and ₹5,000 a month in fixed software and support total ₹1,80,000 in year one before GST and usage-based charges. Ask each bidder to model prepaid and COD orders separately using your expected order mix. For a migration, include any period when both storefronts incur platform or app fees."
         ],
         "table": {
           "columns": [
@@ -292,8 +297,8 @@ export const insights: Insight[] = [
   },
   {
     "slug": "woocommerce-vs-shopify",
-    "title": "WooCommerce vs Shopify for Growing Ecommerce Brands",
-    "seoTitle": "WooCommerce vs Shopify",
+    "title": "Shopify vs WooCommerce in 2027",
+    "seoTitle": "Shopify vs WooCommerce in 2027",
     "summary": "Compare who will operate the store, which capabilities you need and what each setup costs over time. Shopify can reduce hosting work. WooCommerce can suit teams that need WordPress and control their hosting and extension stack.",
     "description": "Compare who will operate the store, which capabilities you need and what each setup costs over time. Shopify can reduce hosting work. WooCommerce can suit teams that need WordPress and control their hosting and extension stack.",
     "category": "Platform choice",
@@ -309,7 +314,7 @@ export const insights: Insight[] = [
     ],
     "cta": "Discuss your platform decision.",
     "published": "2026-11-26",
-    "updated": "2026-11-26",
+    "updated": "2026-12-01",
     "reader": "For ecommerce teams planning their next investment.",
     "sections": [
       {
@@ -342,6 +347,14 @@ export const insights: Insight[] = [
             ]
           ]
         }
+      },
+      {
+        "id": "workflow-test",
+        "title": "Test three workflows before choosing",
+        "paragraphs": [
+          "For a 2027 decision, prototype the hardest promotion or catalogue rule, place an order using your intended payment method and rehearse a partial refund with an inventory adjustment. Have the people who run the store complete those tasks. Record which steps depend on a plan, paid extension or custom code.",
+          "Compare the same twelve-month scenario on both platforms. For Shopify, include the plan, apps and fees for the selected payment setup. For WooCommerce, include hosting, extension renewals, backups and time for updates. Add a migration line for data cleanup, redirects and rehearsals if you already have a store."
+        ]
       },
       {
         "id": "choose",
@@ -443,10 +456,11 @@ export const insights: Insight[] = [
   },
   {
     "slug": "shopify-cro-audit-methodology",
-    "updated": "2026-11-23",
-    "title": "Shopify CRO audit: evidence before fixes",
+    "updated": "2026-12-01",
+    "title": "Shopify CRO Checklist for 2027",
+    "seoTitle": "Shopify CRO Checklist for 2027",
     "description": "A Shopify CRO audit framework for ecommerce teams: check measurement, review the mobile buying journey and prioritise fixes with clear validation criteria.",
-    "summary": "Turn a store review into a useful decision about what to fix next.",
+    "summary": "Work through a Shopify CRO checklist for measurement, mobile product pages, cart and checkout. Record the evidence for each issue and decide how to validate the fix.",
     "reader": "For ecommerce founders and marketing teams deciding whether their store needs focused fixes, a redesign or better measurement.",
     "relatedServices": [
       "shopify-cro",
@@ -496,6 +510,19 @@ export const insights: Insight[] = [
         ]
       },
       {
+        "id": "checkout-checklist",
+        "title": "Verify the cart and checkout before sign-off",
+        "paragraphs": [
+          "Run the checks on the devices and payment routes customers actually use. Record the template, device, expected result, observed result and person responsible. Mark any route you cannot verify so it can be tested before launch."
+        ],
+        "checks": [
+          ["Variant and quantity", "Add a non-default variant on mobile, change quantity and confirm the selected item and totals carry through to checkout."],
+          ["Delivery and discounts", "Try a serviceable and an unserviceable address, then verify the shipping charge and any automatic discount match the offer."],
+          ["Payment and confirmation", "Use an appropriate test environment for success and failure scenarios. Check how the customer retries and confirm that the order and purchase event are recorded once."],
+          ["Post-purchase", "Check the confirmation message and inventory update, then rehearse a refund or cancellation with the operations team."]
+        ]
+      },
+      {
         "id": "prioritise",
         "title": "Separate confirmed faults from hypotheses",
         "paragraphs": [
@@ -532,7 +559,9 @@ export const insights: Insight[] = [
     ],
     "category": "Conversion research",
     "relatedArticles": [
-      "shopify-redesign-vs-cro"
+      "shopify-redesign-vs-cro",
+      "ecommerce-conversion-rate-optimization-guide",
+      "ecommerce-ux-trends"
     ],
     "cta": "Discuss your store’s conversion challenges."
   },
