@@ -1,6 +1,7 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.cascondigital.com').replace(/\/$/, '');
 export const SITE_NAME = 'Cascon Digital';
 export const SITE_DESCRIPTION = 'Cascon Digital is a Shopify agency and AI media studio in Bangalore and Dubai. We build ecommerce stores and create content, marketing and search foundations for brands in India and the UAE.';
+export const FOUNDED_YEAR = '2026';
 export const CONTACT_EMAIL = 'info@cascondigital.com';
 export const CAL_LINK = 'https://cal.com/cascon-haw2fz/15min';
 /** One name for the booking link everywhere, so people and AI agents can find it. */
