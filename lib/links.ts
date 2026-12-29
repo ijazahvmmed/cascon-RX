@@ -2,10 +2,10 @@ export function projectId(name: string) {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 export function serviceHref(tag: string) {
-  const sections: Record<string, string> = {
-    shopify: 'shopify', cro: 'shopify', 'ai-media': 'ai-media', 'ai-photography': 'ai-media',
-    content: 'content-strategy', 'content-strategy': 'content-strategy', 'performance-marketing': 'performance-marketing',
-    automation: 'automation', 'seo-aeo': 'seo-aeo',
+  const pages: Record<string, string> = {
+    shopify: '/shopify-development', cro: '/shopify-cro', 'ai-media': '/ai-video-production', 'ai-photography': '/ai-product-photography',
+    content: '#content-strategy', 'content-strategy': '#content-strategy', 'performance-marketing': '/performance-marketing',
+    automation: '#automation', 'seo-aeo': '#seo-aeo',
   };
-  return sections[tag] ? `/services#${sections[tag]}` : '/services';
+  return `/services${pages[tag] ?? ''}`;
 }

@@ -195,18 +195,18 @@
       "dateSource": "lib/seo.ts"
     },
     "": {
-      "fingerprint": "6b3f4e40e3421fd7244f4d7fe9e7f95aefed72a125595fa653d69d273955c289",
+      "fingerprint": "0620e16918e3c1c8e2397b4a021b9ddf653d8747e38aef4ee4ad72620fbfad0b",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:39:37.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/faqs.ts"
+      "sourceModifiedAt": "2026-12-29T11:07:42.966Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "app/HomeClient.tsx"
     },
     "/clients": {
-      "fingerprint": "7dafe56ce17f731689dfd2ba928a43fd1cd9e4d9b13a8e0e6649f8e272ce8112",
+      "fingerprint": "fc5f8c82d5d6f3bff97028d9c85bed286a818d83b7237eb00e2aebbba673b9d0",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "lib/seo.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/privacy-policy": {
       "fingerprint": "511059ed651a221e6c245e6c2df46486b8bae8477e9adb0d803d1be11bb53812",
@@ -230,18 +230,18 @@
       "dateSource": "data/insights.ts"
     },
     "/work": {
-      "fingerprint": "2f2a8b40eb1dea1443550966468a57d3b2bd4939064b1c2286671fcfbd54bc96",
+      "fingerprint": "b9fdcca195db8948127dd6f0a9e2f2f433a9e85170816d811dd0a8c8fcde20de",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "lib/seo.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/services": {
-      "fingerprint": "0773e51a742ddfc8bdde460301e4387323eefb3f8812f7fbf703e5dc25ed5e99",
+      "fingerprint": "434b2ae73de0d30be9b013090ff8a93f68fab5050638cd36ca8c7a169eafbd97",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:39:37.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/faqs.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/insights/shopify-cro-audit-methodology": {
       "fingerprint": "2796cd7e28896869612d9306f217a33276e8880e451217ecb54618b93ca3c9fc",
@@ -258,11 +258,11 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/services/ai-product-photography": {
-      "fingerprint": "989c08323ad6f9bf5fd4dfdb942fba2a5331bb23841f1f7bc0ec249e6ba8d515",
+      "fingerprint": "9a2194ec93910f9486fe82cbd8b311292228e340fcf787d7b0c1b471bd516664",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/services/ai-video-production": {
       "fingerprint": "d780f5bbc1d72b9764aa9bce72bb7fc14f3da03959287f4b1a7bdb3e8346509e",
@@ -272,18 +272,18 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/services/shopify-cro": {
-      "fingerprint": "65dc3304f7ebd00ecf37fd0136c3885b6ac614b2cc9d018a161a9d2f9361f5f2",
+      "fingerprint": "45e487550e7285103b3d47639b4322343e43c14d41a9738f9ee4517e4a28477e",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:28:09.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/services/shopify-development": {
-      "fingerprint": "0fa28e74c2a202cb10be5170cd028c93e66d8ceb3a2b6af9e41f505d2e7e3946",
+      "fingerprint": "4e1481600d4a01b54d2bbdf0634232493fd6476ef31c00e99f6c1ecb4221b7c7",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T10:59:22.290Z",
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/services/[slug]/page.tsx"
+      "dateSource": "lib/links.ts"
     },
     "/services/shopify-redesign": {
       "fingerprint": "1e662a7b8d868de96e2eac0cdd9365378c43c9eca4f24473de2b85d4069e2386",
@@ -293,67 +293,67 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/services/woocommerce-to-shopify": {
-      "fingerprint": "8294bf26d75ac586d7242bd2509faf31cb19696c0382a871341833af89fddda1",
+      "fingerprint": "94383a4a96e45ea417160cb1e7e2362247ab285ddbdf2371aca5dbffc8d2611a",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T10:36:04.308Z",
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/commercial-services.ts"
+      "dateSource": "lib/links.ts"
     },
     "/work/bagus": {
-      "fingerprint": "d53651fa34c06aec0f2d68e68ce0cc54b849669e59c46b9235f09218f300b037",
+      "fingerprint": "c81060fffa6bc1cc004d9841393e7d4b27f752592b539e46ef651164da338232",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/work/citysky-builders": {
-      "fingerprint": "1af2fe440885b6122d599409a5f7057ae51c2249c4b486f8c32a2c195f824e47",
+      "fingerprint": "ff4d8454e8b01826f99dfcccd087776c78e69bb51fe7bf0b29b7bd484df426f5",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/work/finewares": {
-      "fingerprint": "b33698c4ec08a2070a6bff100c5547bf91a757c1d3e365355b6ddb2aee2c688b",
+      "fingerprint": "66ff8383cf2af2db3bc9447dfef8d331f05c95c0f50c5566df8d6a2488d68b91",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/work/lumy-dates": {
-      "fingerprint": "214e8f618502d2366150c2a85b740bc4ee8e13434bf64940c6450aad713892ce",
+      "fingerprint": "2c950b53dde3f2d9f5738291663fe529de153508384380fa3be8b606b1a4a35b",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/work/slept-club": {
-      "fingerprint": "5930d416f5bd1a0c7454ed273ffdd312e0f3ada3f9b14417b69bdcf2e7faa33c",
+      "fingerprint": "947769dddf7904d7e41c99ed7be5f3c557c72254fcc0cb7d8d5e33aa5e9fecd3",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/shopify-agency/bangalore": {
-      "fingerprint": "dc97e532413867297e21b11e8a38d57457fdb8c43740ce1048ab36da4c09a234",
+      "fingerprint": "c94ce34f01815d5515498379d67928a4fa67338f285cd601f44898328ce316d9",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/shopify-agency/dubai": {
-      "fingerprint": "189a08e23453c627fac74369b51ceaaebbf16d6862409835088c977c5b38762f",
+      "fingerprint": "a52339d628ac739f968fe5cf1330f68aeed8b2279305acc91aa4c30d38711fec",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/shopify-agency/kerala": {
-      "fingerprint": "5fbb267e0c8abf496be2a3de834a7fe95ec456b905b3c357c6d8da22754fdaaf",
+      "fingerprint": "3c6e1363ec7d01b477eb0a621437b30eebab28b3ea8c1d2c77f48ed97071430a",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/insights/3d-virtual-showroom-shopify": {
       "fingerprint": "863c4b114af0e3abb1f80b0f11487f64e607579c8f5a60ab46f4e9686dc793b7",
@@ -391,11 +391,11 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/work/bekid": {
-      "fingerprint": "66a32841fe193275fa47cf6722fae431c7d54c7341ad8d866dfdec75c7387711",
+      "fingerprint": "e8361391389c74161cadb619c9b67d980aea3d52725202f16c1d010d40353244",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/links.ts"
     },
     "/insights/indian-shopify-storefronts-50-store-study": {
       "fingerprint": "7ab56369bd22384eddae0c615f31ef6c4f9fe416ef7d6267b5d6428d7d3b84cf",

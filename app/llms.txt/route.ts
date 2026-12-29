@@ -1,3 +1,4 @@
+import { serviceHref } from '@/lib/links';
 import { commercialServices } from '@/data/commercial-services';
 import { cityPages } from '@/data/locations';
 import { projectProfiles } from '@/data/project-profiles';
@@ -27,7 +28,7 @@ UAE phone: +971 54 747 5998
 - [Cascon & Co.](${SITE_URL}/cascon): Specialist project collaboration.
 
 ## Services
-${services.map(s => `- [${s.name}](${SITE_URL}/services#${s.id}): ${s.description}`).join('\n')}
+${services.map(s => `- [${s.name}](${SITE_URL}${serviceHref(s.id)}): ${s.description}`).join('\n')}
 
 ## Detailed services
 ${commercialServices.map(s => `- [${s.name}](${SITE_URL}/services/${s.slug}): ${s.description}`).join('\n')}
