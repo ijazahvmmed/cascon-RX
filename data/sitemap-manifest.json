@@ -79,6 +79,10 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/insights/uae-shopify-product-pages-study",
+      "lastModified": "2026-12-29"
+    },
+    {
       "path": "/insights/woocommerce-to-shopify-migration-checklist",
       "lastModified": "2026-12-29"
     },
@@ -215,11 +219,11 @@
       "dateSource": "lib/constants.ts"
     },
     "/insights": {
-      "fingerprint": "adaa8322f3a345fa90b4bee11e3e5e17eb1af8cffac6fd9a8ca3438336e46227",
+      "fingerprint": "5d696d29ed475fde57a0bde1cc124c2f158670b26508211f069934026341d2d4",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
+      "sourceModifiedAt": "2026-12-29T09:28:09.000Z",
       "dateBasis": "git-content-commit",
-      "dateSource": "lib/constants.ts"
+      "dateSource": "data/insights.ts"
     },
     "/work": {
       "fingerprint": "2f2a8b40eb1dea1443550966468a57d3b2bd4939064b1c2286671fcfbd54bc96",
@@ -264,9 +268,9 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/services/shopify-cro": {
-      "fingerprint": "983ed984e43c54653d5f7b2289619445a619c967bee5503c4409a5d856126a33",
+      "fingerprint": "65dc3304f7ebd00ecf37fd0136c3885b6ac614b2cc9d018a161a9d2f9361f5f2",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
+      "sourceModifiedAt": "2026-12-29T09:28:09.000Z",
       "dateBasis": "git-content-commit",
       "dateSource": "data/commercial-services.ts"
     },
@@ -453,11 +457,11 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/insights/shopify-website-development-cost-dubai": {
-      "fingerprint": "fbfe10be3a824f8b7576be17624b6fb141b0ce3b8dc8cf16be87f1412c3b6392",
+      "fingerprint": "c13ffbdf6f3e5b60eb521c62c338199b916241789c946f633ad28daff83f1715",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
+      "sourceModifiedAt": "2026-12-29T09:28:09.000Z",
       "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "dateSource": "data/insights.ts"
     },
     "/services/performance-marketing": {
       "fingerprint": "ef9e1a79e939baee2bf15f0a4d3ccd2abc8c9883935f40e1881c3391efee13d2",
@@ -465,6 +469,13 @@
       "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
       "dateBasis": "git-content-commit",
       "dateSource": "data/commercial-services.ts"
+    },
+    "/insights/uae-shopify-product-pages-study": {
+      "fingerprint": "65aaeb29a1cad0e6a9324357bbbb353d0043bf9c778f54369e458cf8d6d09f99",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:28:09.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "data/insights.ts"
     }
   },
   "excluded": []
