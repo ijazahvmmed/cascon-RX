@@ -49,7 +49,7 @@ export const footerColumns = {
       { href: '/services#collaboration-models', label: 'Collaboration models' },
       { href: '/services/shopify-development', label: 'Shopify' },
       { href: '/services#ai-media', label: 'AI Media' },
-      { href: '/services#performance-marketing', label: 'Performance Marketing' },
+      { href: '/services/performance-marketing', label: 'Performance Marketing' },
       { href: '/services#automation', label: 'Automation' },
       { href: '/services#seo-aeo', label: 'SEO & AEO' },
       { href: '/services#content-strategy', label: 'Content Strategy' },

@@ -99,8 +99,8 @@ export const commercialServices: CommercialService[] = [
   {
     "slug": "shopify-cro",
     "name": "Shopify CRO",
-    "title": "Shopify Conversion Rate Optimization",
-    "description": "Find friction in your Shopify buying journey. Cascon reviews analytics, mobile product pages, cart and checkout to prioritise measurable improvements.",
+    "title": "Shopify CRO Services and Store Audits",
+    "description": "Getting visits but few orders? Cascon reviews your Shopify analytics, mobile product pages, cart and checkout, then ranks the fixes. Start with a free audit.",
     "summary": "Find the friction before choosing the fix.",
     "intro": "Shopify conversion rate optimization starts with a reliable picture of how visitors shop. Cascon reviews the store journey and available analytics, then prioritises changes that address specific obstacles to buying. The work can begin with an audit without committing to a full redesign.",
     "fit": "For a store with traffic but unclear drop-offs, difficult product choices, repeated customer questions or a cart journey that needs attention.",
@@ -263,8 +263,8 @@ export const commercialServices: CommercialService[] = [
   {
     "slug": "woocommerce-to-shopify",
     "name": "WooCommerce to Shopify migration",
-    "title": "WooCommerce to Shopify Migration Services",
-    "description": "WooCommerce to Shopify migration services in India. Scope product and customer data, URL redirects, checkout testing and a launch rehearsal.",
+    "title": "WooCommerce to Shopify Migration in India",
+    "description": "Move from WooCommerce to Shopify in India. Most projects cost ₹40,000 to ₹2,00,000 and take 2 to 6 weeks, with a redirect map and launch checks.",
     "summary": "Move platforms with a plan for what must keep working.",
     "intro": "A WooCommerce migration is a change to data, URLs and operating workflows as well as the storefront. Cascon scopes the move by identifying what needs to transfer, what must be rebuilt and what should be retired, with acceptance checks before the domain switches.",
     "fit": "For a WooCommerce business evaluating Shopify, especially when plugins, maintenance or merchandising workflows have become difficult to manage.",
@@ -391,6 +391,10 @@ export const commercialServices: CommercialService[] = [
         "A smaller store moving onto a configured theme typically takes 2 to 3 weeks. Mid-sized catalogues with order history and plugins to replace take 4 to 6 weeks, and complex or redesign projects 6 to 10 weeks. Every schedule includes a sample import, a launch rehearsal and post-launch monitoring."
       ],
       [
+        "Will UPI, cash on delivery and shipping work on the new store?",
+        "We set up UPI, cards and wallets through a provider such as Razorpay, PayU or Cashfree, cash on delivery rules, GST details on invoices and courier options through Shiprocket or another aggregator. We test each one with real orders before the domain moves."
+      ],
+      [
         "How do you protect SEO rankings during the move?",
         "We map every valuable WooCommerce URL to its closest Shopify page with a single 301 redirect, carry over titles, descriptions and content, check the redirects on launch day, and monitor Search Console for at least eight weeks afterwards."
       ],
@@ -462,6 +466,27 @@ export const commercialServices: CommercialService[] = [
         "Placement-ready delivery",
         "Agree image counts, crops, formats and resolution before production. Include editable source files or additional retouching only when scoped."
       ]
+    ],
+    "extraSections": [
+      {
+        "eyebrow": "Fashion & apparel",
+        "title": "On-model images from garment photos.",
+        "intro": "Clothing is harder than packaged goods, because a buyer judges the print, the drape and the fit. We agree what has to stay exact before any image is made.",
+        "items": [
+          [
+            "What we need from you",
+            "Clear front, back and detail photos of each garment, on a mannequin or flat, with accurate colour. Tell us the size worn and any print or embroidery that must match."
+          ],
+          [
+            "What we check",
+            "Print placement, embroidery, seams, sleeve and hem length, and colour against your photos. An image that changes the garment is redone or dropped."
+          ],
+          [
+            "When we suggest a real shoot",
+            "Sheer or heavily textured fabric, exact fit claims and pieces with no usable reference photo. We tell you at the brief stage, before you commit to a set."
+          ]
+        ]
+      }
     ],
     "steps": [
       [
@@ -576,5 +601,115 @@ export const commercialServices: CommercialService[] = [
     ],
     "insights": [],
     "sources": []
+  },
+  {
+    "slug": "performance-marketing",
+    "name": "Performance marketing",
+    "title": "Performance Marketing for Shopify Brands",
+    "description": "Meta, Google and TikTok ads for Shopify brands in India and the UAE, planned around delivered orders and margin, with the store and creative handled together.",
+    "summary": "Ads planned around the orders you keep.",
+    "intro": "Cascon plans and runs Meta, Google and TikTok campaigns for ecommerce brands. We work on the ads, the creative and the store page they lead to as one job, because a campaign can't fix a product page that loses the sale.",
+    "fit": "For a Shopify brand that already sells some orders and wants to spend on ads with clear limits, or one that is spending now and can't tell which orders the ads brought.",
+    "image": "/images/services/performance-marketing.webp",
+    "imageAlt": "Performance marketing service visual from Cascon",
+    "tags": [
+      "performance-marketing"
+    ],
+    "projects": [],
+    "deliverables": [
+      [
+        "Tracking you can check",
+        "Confirm that purchases are recorded once, compare ad platform numbers with Shopify orders, and write down the gaps before any budget decision."
+      ],
+      [
+        "A spending plan",
+        "Work out what you can afford to pay for an order from your own price, product cost, shipping and return rate. Set a test budget and the point at which we stop."
+      ],
+      [
+        "Creative and landing pages",
+        "Prepare image and video ads, including AI-assisted versions of your products, and fix the product page each ad leads to."
+      ],
+      [
+        "A monthly review",
+        "Report spend, new customers and delivered orders in plain words, with what we changed, what we learned and what we suggest next."
+      ]
+    ],
+    "extraSections": [
+      {
+        "eyebrow": "What we count",
+        "title": "Orders placed are not orders kept.",
+        "intro": "Cash on delivery, cancellations and returns change the result, most of all in India. We ask for the numbers that show what stayed sold.",
+        "items": [
+          [
+            "Delivered orders",
+            "Count an order after delivery, not at checkout. A campaign that brings many cash on delivery orders can look good and still lose money."
+          ],
+          [
+            "Cost for each new customer",
+            "Separate new customers from people who would have come back anyway, so repeat buyers don't make an ad look better than it is."
+          ],
+          [
+            "Margin after ads",
+            "Take product cost, shipping, payment fees and returns off each order before deciding whether to spend more."
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      [
+        "Check the numbers",
+        "Review the ad accounts, tracking and store together, and agree what one order is worth to you."
+      ],
+      [
+        "Test small",
+        "Run a limited test with a few clear ideas, a fixed budget and a date to review it."
+      ],
+      [
+        "Keep or stop",
+        "Put more money behind what brings kept orders and stop what doesn't. Every change is written down."
+      ]
+    ],
+    "inputs": [
+      "Access to your ad accounts and Shopify reports. The accounts stay in your name.",
+      "Product cost, shipping cost, return rate and share of cash on delivery orders.",
+      "The products you most want to sell and how much stock you hold."
+    ],
+    "faqs": [
+      [
+        "How much does performance marketing cost?",
+        "There are two costs: what you pay the ad platforms and our fee for the work. We quote the fee after looking at your accounts, because the number of platforms, products and new ads changes the work. The quote shows the two separately."
+      ],
+      [
+        "Do you guarantee a return on ad spend?",
+        "No. Price, margin, demand, stock and competition all affect the result, and nobody controls all of them. We agree a test budget and a stopping point in writing, so the risk has a limit you chose."
+      ],
+      [
+        "Who owns the ad accounts and data?",
+        "You do. Work happens in accounts under your business, and you keep the campaigns, audiences and creative made for you if we stop working together."
+      ],
+      [
+        "Should I fix my store before spending on ads?",
+        "Fix what stops people buying first, like slow mobile pages, missing delivery information or a broken checkout step. Small improvements can wait. The free CRO audit is a quick way to see which kind you have."
+      ],
+      [
+        "Can you make the ads as well as run them?",
+        "Yes. The same team makes product images and video, so the ad and the product page can show the same thing. We check every AI-assisted image against your real product before it runs."
+      ]
+    ],
+    "related": [
+      "shopify-cro",
+      "ai-video-production",
+      "ai-product-photography"
+    ],
+    "insights": [
+      "reduce-rto-indian-d2c-brands",
+      "ecommerce-conversion-rate-optimization-guide"
+    ],
+    "sources": [
+      [
+        "Google Ads conversion measurement",
+        "https://support.google.com/google-ads/answer/1722022"
+      ]
+    ]
   }
 ];
