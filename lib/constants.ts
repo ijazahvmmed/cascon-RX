@@ -1,6 +1,8 @@
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.cascondigital.com').replace(/\/$/, '');
 export const SITE_NAME = 'Cascon Digital';
 export const SITE_DESCRIPTION = 'Cascon Digital is a Shopify agency and AI media studio in Bangalore and Dubai. We build ecommerce stores and create content, marketing and search foundations for brands in India and the UAE.';
+/** Registered company name. The Google Business Profile uses it, so it stands beside the India number on the site. */
+export const LEGAL_NAME = 'Cascon Digital Labs Private Limited';
 export const FOUNDED_YEAR = '2026';
 export const CONTACT_EMAIL = 'info@cascondigital.com';
 export const CAL_LINK = 'https://cal.com/cascon-haw2fz/15min';

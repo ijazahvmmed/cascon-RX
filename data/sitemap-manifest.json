@@ -181,312 +181,312 @@
   ],
   "history": {
     "/cascon": {
-      "fingerprint": "f2c3ec7d3e0b8f680826c35bf50727187082065427ac77f9fe2b5242c40e6137",
+      "fingerprint": "b172a88d203d04d18e1f778026914197a2095cb4ed523968b9a4cf77ee88d149",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "lib/seo.ts"
     },
     "/about": {
-      "fingerprint": "e65b5d2735f29ceb5962a65a64984232b9edca039963bf492e8abf4e01d35388",
+      "fingerprint": "e075bb5681c15750007e532e1bdf166c6ca18a33f42e0252e56ba60ea1ca6461",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:52:51.806Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/about/page.tsx"
-    },
-    "": {
-      "fingerprint": "3e1b34ad4b037b015a6a983f6e51debb40ba2d742f31782651c7008d310262a7",
-      "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "lib/seo.ts"
     },
-    "/clients": {
-      "fingerprint": "1d57d888d4cdacf9c57f3008ff5531ed13c51e6db8ead9668972508e86e6f622",
+    "": {
+      "fingerprint": "210368b80823f4cd58c31f7cbf84aabbee36c02d8dba6f14adc3640eccb9d45e",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "lib/constants.ts"
+    },
+    "/clients": {
+      "fingerprint": "0f58868239476ae463c7d405aafcc20678aecbcc9c44388c4e83aaaca8c170cd",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "lib/seo.ts"
     },
     "/privacy-policy": {
-      "fingerprint": "953046c779635513f639b6addc2b75a622a276b99a3de9efff2026a997ffdedd",
+      "fingerprint": "0dd8967140d74fea1873a32147f5a04097a5c8594990f83ec120e591c9ba6b28",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "lib/seo.ts"
     },
     "/contact": {
-      "fingerprint": "671cb44f9607384c0aac2b221eb913f0c056848af13bde568e8cc9d6dd17ef41",
+      "fingerprint": "abe7e1cb5614a502af186ee18ec292d34df9a8eb61831c03840f049220e26ec7",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:42.182Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "app/contact/page.tsx"
     },
     "/insights": {
-      "fingerprint": "951c6212c75bf69ea0beec85dc93882c84d49a9eeb5ffddaff9c49e1aeaf9735",
+      "fingerprint": "bdcd3d4bcdfc60e09dcbcee146b7168838ef012eba519aad16cbe1fa94127df5",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/work": {
-      "fingerprint": "f37184992801a5233308fc8f3817f8a0a8b21f0ef6c7eca5838e92aba60543d8",
+      "fingerprint": "5fb289a17d9c6cdbb6292b29e118e1b8c03f70ca6cbc8defbd3062a7893c7003",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "lib/seo.ts"
     },
     "/services": {
-      "fingerprint": "1cc07bb05eca1348df61129c06fd2797d515da7e77ae8fdf9f32dad79ca1aaaa",
+      "fingerprint": "8e212568ececdb88881f97c130f360cc6af48d110204a7b04c733a6fe8e0ee59",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "lib/seo.ts"
     },
     "/insights/shopify-cro-audit-methodology": {
-      "fingerprint": "2dd0e1547b4a9e6f162908e3d129d025f9983016b123e0fd09481d015f0dad92",
+      "fingerprint": "ab5c28d100d11065e822145ba1dd72c41b10ea131f1201c15671df89fa5fe4b7",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/woocommerce-to-shopify-migration-checklist": {
-      "fingerprint": "694b51837f11f73789b9ad18f5bf3371280e12a2124919976159afe5a07bf6bc",
+      "fingerprint": "0ab53a1f44033049ab8e28de2b0f7bb5799f939dcb53189c7b3b44752e634c22",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/services/ai-product-photography": {
-      "fingerprint": "98627304581b56f9e95b885dd3751cac83948ce7fd76e62c501b3fb605b44524",
+      "fingerprint": "875c9e47539162c746edf577f482072df728b098053f57097394da773a10832d",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/services/ai-video-production": {
-      "fingerprint": "e25dc385a846dfcf021de9a276e2806f2ef05fb78d5f707af9e2dd3b9223387a",
+      "fingerprint": "493e0c925c3dfeef24b655d1489f26a2acd461c806e4f0a4551eb109b287f14c",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/services/shopify-cro": {
-      "fingerprint": "a0629d7502782ce06a539467838399d50561cae9fde9fdfec0ceafc015dd3948",
+      "fingerprint": "a7dbbc3bb5564a615caa398d1ab8dd7e25a5b415041a3e472a38bb7da769a5f1",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/services/shopify-development": {
-      "fingerprint": "b39233cd0bd6bc44f94e78b37800c6a3eefd3edebf46e89d2ac1238de238f152",
+      "fingerprint": "ce0923c0478605b1bfc7bc1949c8804fd89bb4a677bca0a36d614a622b428876",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/services/shopify-redesign": {
-      "fingerprint": "c28e7e8441fdfc82099d450cff4242e761b8ad39851f6a552c2e4b1bebf75cae",
+      "fingerprint": "c7f3b3df9934235755a2dbf445c71cb31d8076eb526dc4bb37ea69c23575677c",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/services/woocommerce-to-shopify": {
-      "fingerprint": "15503128da93d9aac8c6a364c641e4fa4d0ac9d47be1de4b27730428515d327f",
+      "fingerprint": "1afeb0a1ffdfaaa1813d90acc2d20c5cd74e719efb6c9ddd7d102942262dc877",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/work/bagus": {
-      "fingerprint": "d5b013db7ed06d07dcf6fabc9670384200a758a65fb3fc4f4722313e5d8027ea",
+      "fingerprint": "57960ef9ec55aea5e8599df7b2440aa7056c27e025527f96bd5bb87b528b8803",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/work/citysky-builders": {
-      "fingerprint": "8a526b0b6d0baaf907cdbfc4afa8e4374268f2a2119337ff18fc4e9a6f1ae220",
+      "fingerprint": "b7596ab40ff708b400a1a309caaf9f6cc45a576a779259d96941dc2dcb76f52c",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/work/finewares": {
-      "fingerprint": "89848f8d4de079cb08e6184dcb5cb93279fdc7d1c3baf75fc4551b97571ec89e",
+      "fingerprint": "8bbba774c44c628191485effe45ba3d6b8f0650eaf1a64dd52e73c1b389e87ca",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/work/lumy-dates": {
-      "fingerprint": "cb276073a6211b98d36d8b1ddc04b0e4ed14fac1fef2409e31a1b06ad805eac7",
+      "fingerprint": "1577d7fc95fec55711661317d6c4e58b7d2d27b9a99d92e557e36f819a6118f2",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/work/slept-club": {
-      "fingerprint": "13821c1d1b87ddee65d29b500b360b285ccc0d6e381bc43d2df363a9257d8082",
+      "fingerprint": "bac1fc7d3c9cdb22e60ff440a513acdc8b7b5bd991f3c194e39a68ea39143252",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/shopify-agency/bangalore": {
-      "fingerprint": "9c9a36fbb1d9a954025e940c682b20e352126181875f2d69f537e06e87c45de4",
+      "fingerprint": "ce1d1f84886a9fb0c937936ec8b3743d2a023e5a016ff1132c5a7fc925407666",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/shopify-agency/dubai": {
-      "fingerprint": "d984945818792babb351026d2f8d15ea75a5bad15d80660261259ad66bc2e2b8",
+      "fingerprint": "dded25bab743675ba36b56db46766e59616d9d63ab24c759092880faf3d60c96",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/shopify-agency/kerala": {
-      "fingerprint": "ae8b327473d0f50202323b18253ccc6dd1e1e0cc5e7c9ec533eddc8c579fac7e",
+      "fingerprint": "cbe5532a7626b8fd65dc26b20109b36269a8eb210bb94e81c9300255c19e288f",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/3d-virtual-showroom-shopify": {
-      "fingerprint": "d077b257e11ae6c643ccc3b8548f2d5db5be7c0c706fa2a51b97d38ad72d4155",
+      "fingerprint": "8e44edd786a8379106a3fae33ec4c326b3568d750e47846638f53ba41057568f",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/how-long-to-build-shopify-store": {
-      "fingerprint": "248f6bcced5e0aa02ef3daedd8a9dae9075307017371c50d7795de10df7203f0",
+      "fingerprint": "89259fe6e4cd9ed0706ce30195d3069baaa0e8c885842312eb45f8758defdb79",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/shopify-redesign-vs-cro": {
-      "fingerprint": "fcf62143566810ef5a45dabc7fd72142ca465598df373e778f245bc6d8fc80a2",
+      "fingerprint": "6e9687fe10d86ac56a18a2e7691fe4f1966f6b01302567b6d37738c811ba2706",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/shopify-website-development-cost-india": {
-      "fingerprint": "1aef582592278ca82cafc9a568f745208701adcc66bc2691a5de2d683e83ba68",
+      "fingerprint": "49dada9c49223cbc05243c66af88c53fcb8b0cdee9a8cdb3f051040abc202a1b",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/woocommerce-vs-shopify": {
-      "fingerprint": "88d42656bb532b8e889c6c6f4a475ae040d3d59797cc7b848f815cda5d877d51",
+      "fingerprint": "313c5f571255f5037b81dc5a664c4a378834db0b99658c78a7542237809c9c99",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/work/bekid": {
-      "fingerprint": "7c4558e615a387fa3a10dcf4c73cea9deaa35ccb79e58af726bfeea39d307cec",
+      "fingerprint": "e25fbf0c6c8b94f51f8efe01b361269a5b6f8b5583b10bf99a39772630c87015",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/indian-shopify-storefronts-50-store-study": {
-      "fingerprint": "2b5069d9532b1ee0f7b39439ed68688003a2301a7df7aad734e3ff68e8cbcaf7",
+      "fingerprint": "0202df589f0ee1ce65c9e72dd1c3c42b8c78febc430b6db6930550121f653389",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/tools/cro-audit/methodology": {
-      "fingerprint": "3e2608942fa31f79c78019ccbe2b8f76d485252e2abcf513d9a7aeafd8296788",
+      "fingerprint": "812193adecb0e097ea99b4b56bbd63a40bb5604a74db3f1d1b3c9b72bf31be31",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "lib/seo.ts"
     },
     "/tools/cro-audit": {
-      "fingerprint": "cb7d80ea5d9b8c32ddb20462816ee9cfb4778f6ed3ff7d4fe9e649007dd259ef",
+      "fingerprint": "bb43bcf8d7c1496d39a975d2f783a8c44ba30ebc5a4a67b82c3a5fae1538d152",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/ai-search-optimization-shopify": {
-      "fingerprint": "0f4845f809d735310903c795233eadd9d620d17a6d7973646fa5730c37e6b050",
+      "fingerprint": "bb5ce57e9499068708861e85fe8034e1806e345e0c2970c4f3e3c0ae25a914f1",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/d2c-website-development-cost-india": {
-      "fingerprint": "c0bdc69d902bea950b2bba2e804b486556948dff72b73a5de837ddd7dd4a4c5e",
+      "fingerprint": "8ef5e4b5fdf4fc866d3888b5da35f00b6082b6e7aa8c48d968e3075df3fdcf25",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/ecommerce-conversion-rate-optimization-guide": {
-      "fingerprint": "109b432ebb190862ef471e2b769a0b5f2657a995dcdc407d76fddd04936dbe0c",
+      "fingerprint": "88d9f68280291a10bdea1d59a48203ceeb336cc84ead9ed1f2498963ee690c33",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/ecommerce-ux-trends": {
-      "fingerprint": "dcecf6046c183c490071ee5e562bccc3df29b4f78b8227e422a899d3b1c8dad8",
+      "fingerprint": "86e3fd7bb89181cdac162a3e68d1c9c68f0a590b4ae95fc9943d4f6373bb5727",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/how-to-choose-shopify-development-agency": {
-      "fingerprint": "87877c4356507496af678429774d2bdb555f2a8d5070033a09d5f73284aef75b",
+      "fingerprint": "070010d285a800cf1ff85ce00074a6f73803980fa86531f4a4097e2b4030c62b",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/reduce-rto-indian-d2c-brands": {
-      "fingerprint": "ee610ef84c9edfd9bcf19ab0c3f2edaf888a860e2a20598bf64dc4a9a8fbc9b8",
+      "fingerprint": "2ba6b5f063add07eb8f142a17245327dad947bb1193c50ee73f4cbdc4d255d85",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/shopify-website-development-cost-dubai": {
-      "fingerprint": "6940c0f0f7aa8cf0fe77db4b480d462877460915e2ef988e8a5ace5e9e6a3070",
+      "fingerprint": "48500e937431cd90b00a09b8ce2c9fb3e2c1bb7139a59b977d50b55f537fa6e1",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/services/performance-marketing": {
-      "fingerprint": "7c1e128d751e95311af69d99901344d7df3c89fea264b39eba22a4a2acc9f33d",
+      "fingerprint": "a6dc97e0551d093e7bbe5ee29b05adb0e07bc0f0d4de809899487e0bce45d277",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/uae-shopify-product-pages-study": {
-      "fingerprint": "ec481036bbceed54cde4ddffb0bb5d0fe0ce4877a1d1a20f5e18ec47040041a2",
+      "fingerprint": "2aebb9c9b871c96d42720a1deb8c69976d7aad28f6672b4ef39cb40916d0468e",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     },
     "/tools/shopify-cost-calculator": {
-      "fingerprint": "2781156f1bd65c59680520118994838385223e838afcaf99a60e005020cb744c",
+      "fingerprint": "18a7028f5bacb165d6878bcdce52a2193c6b4f323589e08269d19ecd31855918",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T12:51:34.510Z",
+      "sourceModifiedAt": "2026-12-29T13:02:05.323Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "dateSource": "lib/constants.ts"
     }
   },
   "excluded": []
