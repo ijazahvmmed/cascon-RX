@@ -171,7 +171,8 @@ export const commercialServices: CommercialService[] = [
     ],
     "insights": [
       "shopify-cro-audit-methodology",
-      "shopify-redesign-vs-cro"
+      "shopify-redesign-vs-cro",
+      "uae-shopify-product-pages-study"
     ],
     "sources": [
       [

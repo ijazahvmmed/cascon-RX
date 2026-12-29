@@ -1,5 +1,6 @@
 import { benchmarkInsight } from './benchmark-insight';
 import { insights2027 } from './insights-2027';
+import { uaeInsight } from './uae-insight';
 
 export interface InsightSection {
   id: string;
@@ -42,6 +43,7 @@ export interface Insight {
 }
 
 export const insights: Insight[] = [
+  uaeInsight,
   ...insights2027,
   benchmarkInsight,
   {

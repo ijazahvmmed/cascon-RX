@@ -183,7 +183,8 @@ export const insights2027: Insight[] = [
     ],
     "relatedArticles": [
       "shopify-website-development-cost-india",
-      "how-to-choose-shopify-development-agency"
+      "how-to-choose-shopify-development-agency",
+      "uae-shopify-product-pages-study"
     ],
     "sections": [
       {
