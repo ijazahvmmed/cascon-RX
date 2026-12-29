@@ -11,7 +11,7 @@ import ContentCta from '@/components/ContentCta';
 import CaseCard from '@/components/CaseCard';
 import JsonLd from '@/components/JsonLd';
 import { pageMetadata, webPageSchema } from '@/lib/seo';
-import { SITE_URL } from '@/lib/constants';
+import { CAL_LINK, SITE_URL } from '@/lib/constants';
 export function generateStaticParams() { return commercialServices.map(s => ({ slug: s.slug })); }
 async function getService(params: Promise<{ slug: string }>) { const { slug } = await params; const service = commercialServices.find(s => s.slug === slug); if (!service) notFound(); return service; }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) { const s = await getService(params); return pageMetadata('/services/' + s.slug, s.title, s.description, { image: s.image }); }
@@ -19,7 +19,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const s = await getService(params), path = '/services/' + s.slug;
   const projects = s.projects.flatMap(slug => allWorkCards.filter(project => project.slug === slug));
   return <div className="interior-gradient"><ContentIntro title={s.title} label={s.name} description={s.intro} crumbs={[{ name: 'Services', path: '/services' }, { name: s.name, path }]} />
-    <div className="shell content-body"><section className="content-feature"><div><span className="eyebrow">The right fit</span><h2>{s.summary}</h2><p>{s.fit}</p><Link className="context-link" href="/contact">Discuss the fit for your business →</Link></div><div className="service-visual"><Image src={s.image} alt={s.imageAlt} fill sizes="(max-width: 640px) 90vw, 43vw" /></div></section>
+    <div className="shell content-body"><section className="content-feature"><div><span className="eyebrow">The right fit</span><h2>{s.summary}</h2><p>{s.fit}</p><a className="context-link" href={CAL_LINK} target="_blank" rel="noopener noreferrer">Discuss the fit on a 15-minute call ↗</a></div><div className="service-visual"><Image src={s.image} alt={s.imageAlt} fill sizes="(max-width: 640px) 90vw, 43vw" /></div></section>
     <section className="content-section"><div className="section-heading"><span className="eyebrow">Scope & deliverables</span><h2>What the work can include.</h2></div><div className="detail-grid">{s.deliverables.map(([title,body]) => <section key={title}><h3>{title}</h3><p>{body}</p></section>)}</div></section>
     {s.extraSections?.map(x => <section className="content-section" key={x.title}><div className="section-heading"><span className="eyebrow">{x.eyebrow}</span><h2>{x.title}</h2>{x.intro && <p>{x.intro}</p>}</div>{x.pricing ? <PricingTiers tiers={x.items} /> : <div className="detail-grid">{x.items.map(([title,body]) => <section key={title}><h3>{title}</h3><p>{body}</p></section>)}</div>}</section>)}
     <section className="content-section"><div className="section-heading"><span className="eyebrow">A shared process</span><h2>From the brief to the next decision.</h2></div><ol className="process-list">{s.steps.map(([title,body],i) => <li key={title}><span className="eyebrow">0{i + 1}</span><h3>{title}</h3><p>{body}</p></li>)}</ol></section>

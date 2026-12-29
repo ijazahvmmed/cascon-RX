@@ -7,7 +7,7 @@ import BrandLogo from './BrandLogo';
 import Icon from './Icon';
 import AIProviderLinks from './AIProviderLinks';
 import { aiQuestion } from '@/data/ai';
-import { CONTACT_EMAIL, WHATSAPP_URL } from '@/lib/constants';
+import { CAL_LABEL, CAL_LINK, CONTACT_EMAIL, WHATSAPP_URL } from '@/lib/constants';
 import { trackCustomEvent } from '@/lib/fpixel';
 import { getAssistantRequest, getServerAssistantRequest, requestAssistant, subscribeToAssistant, type AssistantView } from '@/lib/assistant';
 
@@ -73,7 +73,7 @@ export default function ContactPanel() {
           <span className="eyebrow" data-assistant-reveal>Good things start here</span>
           <h2 ref={heading} id="contact-panel-title" tabIndex={-1} data-assistant-reveal>What’s on<br />your mind?</h2>
           <p id="contact-panel-description" data-assistant-reveal>A store, a campaign, or just an idea.<br />We’d love to hear it.</p>
-          <div className="contact-dialog__actions" data-assistant-reveal><WhatsAppAction /><a href={'mailto:' + CONTACT_EMAIL + '?subject=Let%E2%80%99s%20talk%20about%20a%20project'} className="contact-channel"><Icon name="mail" /><span>Email us<small>{CONTACT_EMAIL}</small></span><Icon name="arrow-up-right" /></a><button type="button" className="contact-channel contact-channel--ai" onClick={chooseAI}><Icon name="sparkles" /><span>Ask AI about Cascon<small>Your question, already prepared</small></span><Icon name="arrow-right" /></button></div>
+          <div className="contact-dialog__actions" data-assistant-reveal><a href={CAL_LINK} target="_blank" rel="noopener noreferrer" className="contact-channel contact-channel--primary"><Icon name="message" /><span>{CAL_LABEL}<small>By video, at a time you choose</small></span><Icon name="arrow-up-right" /></a><WhatsAppAction /><a href={'mailto:' + CONTACT_EMAIL + '?subject=Let%E2%80%99s%20talk%20about%20a%20project'} className="contact-channel"><Icon name="mail" /><span>Email us<small>{CONTACT_EMAIL}</small></span><Icon name="arrow-up-right" /></a><button type="button" className="contact-channel contact-channel--ai" onClick={chooseAI}><Icon name="sparkles" /><span>Ask AI about Cascon<small>Your question, already prepared</small></span><Icon name="arrow-right" /></button></div>
           <div className="contact-dialog__links" data-assistant-reveal><Link href="/services" onClick={close}>Explore services <Icon name="arrow-right" /></Link><Link href="/work" onClick={close}>View our work <Icon name="arrow-right" /></Link></div>
         </> : <>
           <button type="button" className="assistant-back" onClick={() => setView('contact')}><Icon name="arrow-right" />Contact options</button>

@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import gsap from 'gsap';
 import { mainNavLinks } from '@/data/navigation';
+import { CAL_LABEL, CAL_LINK } from '@/lib/constants';
 import BrandLogo from './BrandLogo';
 import ServicesMenu from './ServicesMenu';
 import MobileServicesMenu from './MobileServicesMenu';
@@ -104,12 +105,12 @@ export default function Navbar() {
     <div className="site-nav__inner">
       <Link href="/" aria-label="Cascon home" className="site-nav__brand"><BrandLogo light={light || menuVisible} /></Link>
       <nav className="site-nav__links" aria-label="Main navigation">{mainNavLinks.map(link => link.href === '/services' ? <ServicesMenu key={link.href} active={pathname.startsWith('/services')} onOpenChange={setServicesOpen} /> : <Link key={link.href} href={link.href} aria-current={pathname === link.href ? 'page' : undefined}>{link.label}</Link>)}</nav>
-      <MorphButton href="/contact" label="Contact" className="site-nav__contact" variant={light ? 'light' : 'dark'} />
+      <MorphButton href={CAL_LINK} label={CAL_LABEL} className="site-nav__contact" variant={light ? 'light' : 'dark'} />
       <button ref={toggle} className="site-nav__toggle" aria-label={open ? 'Close mobile menu' : 'Open mobile menu'} aria-expanded={open} aria-controls={menuVisible ? 'mobile-menu' : undefined} onClick={() => { if (open) setOpen(false); else { setHidden(false); setMenuVisible(true); setOpen(true); } }}><span /><span /></button>
     </div>
     {menuVisible && <div ref={menu} className={`site-menu ${!open ? 'site-menu--closing' : ''}`} id="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigation" data-lenis-prevent>
       <nav aria-label="Mobile navigation">{mainNavLinks.map(link => link.href === '/services' ? <MobileServicesMenu key={link.href} onNavigate={() => setOpen(false)} /> : <Link key={link.href} href={link.href} data-menu-link aria-current={pathname === link.href ? 'page' : undefined} onClick={() => setOpen(false)}>{link.label}</Link>)}</nav>
-      <div className="site-menu__contact" data-menu-link onClick={() => setOpen(false)}><MorphButton href="/contact" label="Contact" variant="light" /></div>
+      <div className="site-menu__contact" data-menu-link onClick={() => setOpen(false)}><MorphButton href={CAL_LINK} label={CAL_LABEL} variant="light" /></div>
     </div>}
   </header>;
 }

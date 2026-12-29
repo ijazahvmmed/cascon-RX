@@ -17,6 +17,9 @@ for (const path of paths) {
   assert.ok(!/Antigravity|Pause motion|Resume motion/i.test(document), path + ' contains a removed element');
   assert.ok(document.includes('https://wa.me/918281663376?text='), path + ' needs the WhatsApp contact link');
   assert.ok(/<a [^>]*href="https:\/\/cal\.com\/cascon-haw2fz\/15min"[^>]*>Book a 15-minute call/.test(document), path + ' needs a booking link that says what it is');
+  const header = document.match(/<header class="site-nav[\s\S]*?<\/header>/)?.[0] || '';
+  assert.ok(header.includes('href="https://cal.com/cascon-haw2fz/15min"'), path + ' header button needs to open the booking page');
+  for (const label of ['Discuss your project', 'Tell us about your project', 'Discuss the fit for your business']) assert.ok(!document.includes(label), path + ' still sends "' + label + '" to the contact page');
   assert.ok(!document.includes('Work with us'), path + ' still hides the booking link behind a vague name');
   if (['', '/work', '/clients'].includes(path)) for (const name of ['Finewares', 'WearSlept', 'Lumy Dates', 'Citysky Builders']) assert.ok(document.includes(name), path + ' missing ' + name);
   const title = document.match(/<title>(.*?)<\/title>/)?.[1];
@@ -45,7 +48,8 @@ for (const path of paths) {
     const faq = schemas.find(s => s['@type'] === 'FAQPage');
     assert.equal(faq.mainEntity.length, 6);
     const open = document.replace(/<details\b[\s\S]*?<\/details>/g, '').replace(/<!-- -->/g, '');
-    for (const fact of ['₹60,000 to ₹1,50,000', 'AED 6,000 to AED 12,000', '3 to 5 weeks']) assert.ok(open.includes(fact), 'Home needs ' + fact + ' outside the closed questions');
+    // The owner chose to keep prices off the open home page. They stay in the questions, on the other pages and in the AI files.
+    assert.ok(!/₹60,000|AED 6,000/.test(open), 'Home should not show store prices outside the closed questions');
     assert.equal((document.match(/<details class="faq-item">/g) || []).length, 6);
   }
   for (const schema of schemas) assert.ok(!JSON.stringify(schema).includes('cascon.systems'));
