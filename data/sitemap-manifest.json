@@ -4,7 +4,7 @@
   "entries": [
     {
       "path": "",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/about",
@@ -20,7 +20,7 @@
     },
     {
       "path": "/contact",
-      "lastModified": "2026-11-23"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/insights",
@@ -40,11 +40,11 @@
     },
     {
       "path": "/insights/ecommerce-conversion-rate-optimization-guide",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/insights/ecommerce-ux-trends",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/insights/how-long-to-build-shopify-store",
@@ -84,39 +84,43 @@
     },
     {
       "path": "/insights/woocommerce-vs-shopify",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/privacy-policy",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/services",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/services/ai-product-photography",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/services/ai-video-production",
-      "lastModified": "2026-11-26"
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/services/performance-marketing",
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/services/shopify-cro",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/services/shopify-development",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/services/shopify-redesign",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/services/woocommerce-to-shopify",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/shopify-agency/bangalore",
@@ -124,7 +128,7 @@
     },
     {
       "path": "/shopify-agency/dubai",
-      "lastModified": "2026-12-01"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/shopify-agency/kerala",
@@ -132,7 +136,7 @@
     },
     {
       "path": "/tools/cro-audit",
-      "lastModified": "2026-11-28"
+      "lastModified": "2026-12-29"
     },
     {
       "path": "/tools/cro-audit/methodology",
@@ -183,11 +187,11 @@
       "dateSource": "lib/constants.ts"
     },
     "": {
-      "fingerprint": "ec63e03d5756d676839e4f09574c297c663c81fad8f3a40d3fd73a8235a437ef",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:18:53.100Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/constants.ts"
+      "fingerprint": "00d8ecd1734b939cc8fa25112ecc722c8f210fe3f84bd9df820a64b078812f0a",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "data/commercial-services.ts"
     },
     "/clients": {
       "fingerprint": "e1aa3cf349dd19687dee3535187e75466c8244ad29ef35e82105b0ed3c63eaaf",
@@ -197,18 +201,18 @@
       "dateSource": "data/work.ts"
     },
     "/privacy-policy": {
-      "fingerprint": "d3e89846371c93cd9879f7834090ad306f6b66f7d3ed215021055d98c7482c54",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T15:34:26.169Z",
-      "dateBasis": "modified-working-tree-source",
+      "fingerprint": "facc536a93fca3f5bcd8b76c103120243df2e6a4b58d6ed37f20a98cae38d30e",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T08:47:41.000Z",
+      "dateBasis": "git-content-commit",
       "dateSource": "app/privacy-policy/page.tsx"
     },
     "/contact": {
-      "fingerprint": "9d9758d8f795d3c8d81b0b865827154b883a19cf4f8fbea91d21045c986d2864",
-      "lastModified": "2026-11-23",
-      "sourceModifiedAt": "2026-11-23T13:04:13.881Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/seo.ts"
+      "fingerprint": "f41939747643bc40176ce778b9a03d53730758cf320744fe367a68c054e6b2df",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T08:47:41.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "app/contact/page.tsx"
     },
     "/insights": {
       "fingerprint": "251d1700da36692be2031ae9710e8500b0cb786db6bb69864dd57afef12b1f8d",
@@ -225,10 +229,10 @@
       "dateSource": "data/work.ts"
     },
     "/services": {
-      "fingerprint": "e935f99443bc6c1dec6d888fc56e2e52d27d761972ae2f87a0243536c7546e24",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:35:16.795Z",
-      "dateBasis": "modified-working-tree-source",
+      "fingerprint": "481d41265ce7bd45d1593b6684deed7ba3c387e47ea0797a218817a2dd757906",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
       "dateSource": "data/commercial-services.ts"
     },
     "/insights/shopify-cro-audit-methodology": {
@@ -246,46 +250,46 @@
       "dateSource": "data/insights.ts"
     },
     "/services/ai-product-photography": {
-      "fingerprint": "512dda6f4c415fda265a4385408ddc4e1afc1329e71b6dd259602c41ed817543",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "fingerprint": "d08a1f1f7bfe0c8c10715b1bf96ae84fef70cc6270ecab4bbf3f8c5efdaf8048",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "app/services/[slug]/page.tsx"
     },
     "/services/ai-video-production": {
-      "fingerprint": "3c2dfab36986f70defe86e0d1140b9048ad25e10d31de5703475c074be539578",
-      "lastModified": "2026-11-26",
-      "sourceModifiedAt": "2026-11-26T09:21:53.203Z",
-      "dateBasis": "modified-working-tree-source",
+      "fingerprint": "1fa0e2a9973b0215e74966918d18d817847be7522f5d25e5ca2a493d2b95f076",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
       "dateSource": "app/services/[slug]/page.tsx"
     },
     "/services/shopify-cro": {
-      "fingerprint": "a2333eb3c70de12dbd1a9f06b85a717122237fb70996d80b5ccc6c30e22db9b4",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "fingerprint": "6a777016e36e3bc554238e39100dfdb19faefb41e9a115bff765b11cb86922b8",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "app/services/[slug]/page.tsx"
     },
     "/services/shopify-development": {
-      "fingerprint": "7b02a3ad816ea7b19c3835dcef444ee8b217209c4f44c8ed68aab7fdb73ffd31",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T08:27:45.766Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "fingerprint": "a24649d8a72e513967cd78fa2406c29ddb2a5270185d764752d135a9afb4d4d1",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "app/services/[slug]/page.tsx"
     },
     "/services/shopify-redesign": {
-      "fingerprint": "4fc6aafe936393f668bdb4456daf8c8620a59504ded646b96e6c48a4c8d18f01",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "fingerprint": "600c23df5045cf2d22cda1fb1dbe2c6b2118ab64ed38b7ec250105840cc6a9d5",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "app/services/[slug]/page.tsx"
     },
     "/services/woocommerce-to-shopify": {
-      "fingerprint": "4fe7e3dc96e40fd4bcca1297d6d75aa587896d458b0987b92a4b6ab8f5ea8d35",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "data/insights.ts"
+      "fingerprint": "8e00ced1e38002dda54c40e2f680153ac5b188a16879f7a6ebf434f17b0adeef",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "app/services/[slug]/page.tsx"
     },
     "/work/bagus": {
       "fingerprint": "01902478224dcaea6a0c7b0bbbf1997d1a8a489550a2d85275df7d1f2a9f3eb0",
@@ -330,11 +334,11 @@
       "dateSource": "app/shopify-agency/[city]/page.tsx"
     },
     "/shopify-agency/dubai": {
-      "fingerprint": "9f54344cbf95e3e88a3c90d1f4768255ea1a8bc92da63bfb2294173df793be94",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T08:27:45.765Z",
-      "dateBasis": "modified-working-tree-source",
-      "dateSource": "app/shopify-agency/[city]/page.tsx"
+      "fingerprint": "8c71b1a06260a8ce8df4ce32d503e15c292c4e60747e87e6509368f0fd090ebd",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "data/commercial-services.ts"
     },
     "/shopify-agency/kerala": {
       "fingerprint": "c00182e4e3b66e57c7987d117910911f5aad52679f531646ec14c3086b42d2d1",
@@ -372,10 +376,10 @@
       "dateSource": "data/insights.ts"
     },
     "/insights/woocommerce-vs-shopify": {
-      "fingerprint": "b3ef8b5277e72941e07dba2173139b7d82c39df4df74c26d6dc2e37569493c01",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
-      "dateBasis": "modified-working-tree-source",
+      "fingerprint": "a6f62307bba6d03ba3c323c9b5f4716123e0950cc614b20c5aa15f4894f4d26d",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
       "dateSource": "data/insights.ts"
     },
     "/work/bekid": {
@@ -400,11 +404,11 @@
       "dateSource": "lib/cro/model.ts"
     },
     "/tools/cro-audit": {
-      "fingerprint": "e58625d0db84e018c240dd104e23db02ef71f68bbd75a95188a519bb247d3c96",
-      "lastModified": "2026-11-28",
-      "sourceModifiedAt": "2026-11-28T13:03:36.000Z",
+      "fingerprint": "468489bb4c623bc4546710e1c82f1dcd27e09d2802494caed0ffdcd89ec2b67e",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T08:47:41.000Z",
       "dateBasis": "git-content-commit",
-      "dateSource": "app/tools/cro-audit/scanner.tsx"
+      "dateSource": "lib/constants.ts"
     },
     "/insights/ai-search-optimization-shopify": {
       "fingerprint": "9bbd7593a4f32ee857eff355c760cdbfb90a2e946a1596a7f10a17315ff3ebd8",
@@ -421,17 +425,17 @@
       "dateSource": "data/insights.ts"
     },
     "/insights/ecommerce-conversion-rate-optimization-guide": {
-      "fingerprint": "e41e83bb15782feefaecd80dbf453b1f0890d898408c0751d5994c5b8f32d770",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
-      "dateBasis": "modified-working-tree-source",
+      "fingerprint": "87f90a691e31fce4478e71360123507d420c3069d937fd21c7827a0a99348453",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
       "dateSource": "data/insights.ts"
     },
     "/insights/ecommerce-ux-trends": {
-      "fingerprint": "61711c92db22154c5953f9dc7afc44a3b9060a88c9f6da2a13e3814c95f4d39c",
-      "lastModified": "2026-12-01",
-      "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
-      "dateBasis": "modified-working-tree-source",
+      "fingerprint": "0d73237b5781acf54cb1bdbd9d79a424a242969949e16998c7a430d29d7451e5",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
       "dateSource": "data/insights.ts"
     },
     "/insights/how-to-choose-shopify-development-agency": {
@@ -454,6 +458,13 @@
       "sourceModifiedAt": "2026-12-01T06:15:24.108Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
+    },
+    "/services/performance-marketing": {
+      "fingerprint": "c163adb2d424ddb67828a91c5fa43d3ff199c49c42b44f2a66c852a0d50dac56",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T09:11:54.000Z",
+      "dateBasis": "git-content-commit",
+      "dateSource": "app/services/[slug]/page.tsx"
     }
   },
   "excluded": []
