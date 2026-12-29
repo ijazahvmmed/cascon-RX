@@ -44,6 +44,8 @@ for (const path of paths) {
   if (path === '') {
     const faq = schemas.find(s => s['@type'] === 'FAQPage');
     assert.equal(faq.mainEntity.length, 6);
+    const open = document.replace(/<details\b[\s\S]*?<\/details>/g, '').replace(/<!-- -->/g, '');
+    for (const fact of ['₹60,000 to ₹1,50,000', 'AED 6,000 to AED 12,000', '3 to 5 weeks']) assert.ok(open.includes(fact), 'Home needs ' + fact + ' outside the closed questions');
     assert.equal((document.match(/<details class="faq-item">/g) || []).length, 6);
   }
   for (const schema of schemas) assert.ok(!JSON.stringify(schema).includes('cascon.systems'));

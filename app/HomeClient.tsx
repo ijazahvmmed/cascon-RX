@@ -10,6 +10,7 @@ import { services } from '@/data/services';
 import { allWorkCards } from '@/data/work';
 import { CONTACT_EMAIL } from '@/lib/constants';
 import { serviceHref } from '@/lib/links';
+import { MARKETS, STARTER_WEEKS, range } from '@/lib/store-cost';
 import CaseCard from '@/components/CaseCard';
 import MorphButton from '@/components/MorphButton';
 import ScrollReveal from '@/components/ScrollReveal';
@@ -26,7 +27,7 @@ export default function Home() {
       <div className="hero-copy"><h1 id="home-title">Cascon is a Shopify agency working across design, AI media, marketing and ecommerce growth.</h1><div className="hero-locations"><Link href="/contact#bangalore"><Icon name="pin" /> Bangalore</Link><Link href="/contact#dubai"><Icon name="pin" /> Dubai</Link><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></div></div>
     </section>
     <div className="home-gradient">
-      <section className="home-statement shell"><ScrollReveal><h2>We’re building a <strong>benchmark agency</strong> to help ambitious brands look better. And sell more.</h2><MorphButton href="/about" label="About us" /></ScrollReveal></section>
+      <section className="home-statement shell"><ScrollReveal><h2>We’re building a <strong>benchmark agency</strong> to help ambitious brands look better. And sell more.</h2><p className="home-price">A starter Shopify store costs {range(MARKETS.india.build.starter, 'india')} in India or {range(MARKETS.uae.build.starter, 'uae')} in the UAE, before tax. It typically takes {STARTER_WEEKS}. <Link href="/tools/shopify-cost-calculator">Work out your cost</Link></p><MorphButton href="/about" label="About us" /></ScrollReveal></section>
       <section className="home-work shell" aria-label="Selected Shopify and creative projects"><div className="case-grid">{featured.map(work => <ScrollReveal key={work.name}><CaseCard {...work} /></ScrollReveal>)}</div><div className="center-action"><MorphButton href="/work" label="More work" /></div></section>
       <section className="home-clients shell" aria-labelledby="clients-title"><ScrollReveal><h2 id="clients-title">We work with <strong>ambitious brands</strong><br />in India, the UAE and beyond.</h2></ScrollReveal><ClientLogoGrid /><Toolkit /><div className="center-action"><MorphButton href="/clients" label="Our clients" /></div></section>
     </div>
