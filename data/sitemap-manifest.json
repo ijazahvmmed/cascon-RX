@@ -237,11 +237,11 @@
       "dateSource": "lib/links.ts"
     },
     "/services": {
-      "fingerprint": "434b2ae73de0d30be9b013090ff8a93f68fab5050638cd36ca8c7a169eafbd97",
+      "fingerprint": "644e926cf0092c75b52a05b1c16e085051bc77417c30e0cb98501255d2740b0b",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T11:06:26.957Z",
+      "sourceModifiedAt": "2026-12-29T11:10:29.608Z",
       "dateBasis": "modified-working-tree-source",
-      "dateSource": "lib/links.ts"
+      "dateSource": "app/services/page.tsx"
     },
     "/insights/shopify-cro-audit-methodology": {
       "fingerprint": "2796cd7e28896869612d9306f217a33276e8880e451217ecb54618b93ca3c9fc",

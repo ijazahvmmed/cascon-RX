@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import PageIntro from '@/components/PageIntro';
-import ServiceDirectory from '@/components/ServiceDirectory';
 import CaseCard from '@/components/CaseCard';
 import ContentCta from '@/components/ContentCta';
 import JsonLd from '@/components/JsonLd';
@@ -18,6 +17,7 @@ const starts: { need: string; label: string; href: string; price: string; time: 
   { need: 'You get visits but few orders', label: 'Shopify CRO', href: '/services/shopify-cro', price: 'Free audit tool, then quoted by scope', time: 'Agreed in the quote' },
   { need: 'You sell on WooCommerce', label: 'WooCommerce to Shopify', href: '/services/woocommerce-to-shopify', price: 'Most moves in India: ₹40,000 to ₹2,00,000', time: '2 to 6 weeks' },
   { need: 'Your product pictures are weak or don’t match', label: 'AI product photography', href: '/services/ai-product-photography', price: 'Quoted once we’ve seen your photos', time: 'A sample first, then the set' },
+  { need: 'You need product videos for the store or ads', label: 'AI video production', href: '/services/ai-video-production', price: 'Quoted from the story and length', time: 'A storyboard first, then the film' },
   { need: 'You’re ready to pay for traffic', label: 'Performance marketing', href: '/services/performance-marketing', price: 'Fee quoted after a look at your accounts', time: 'Reviewed every month' },
 ];
 const together: [string, string][] = [
@@ -28,8 +28,7 @@ const together: [string, string][] = [
 const steps: [string, string][] = [
   ['List', 'Send us your products and the photos you have. We mark which photos are good enough and which products need new ones.'],
   ['Agree', 'You see the page design and a sample image. We don’t make the full set until you’ve approved both.'],
-  ['Make', 'We build the store and produce the images side by side, and check each image against your real product.'],
-  ['Launch', 'We test buying on a phone, go through the launch checklist and show your team how to edit the store.'],
+  ['Make and launch', 'We build the store and the images side by side, checking each image against your real product. Then we test buying on a phone and show your team how to edit the store.'],
 ];
 const faqs: [string, string][] = [
   ['Do I have to take the store and the images together?', 'No. Many projects are only a store, a redesign or a set of images. Taking both helps most when you’re launching, or when your current pictures are holding back the pages.'],
@@ -47,11 +46,10 @@ export default function ServicesPage() {
       <section className="content-section" id="shopify"><div className="section-heading"><span className="eyebrow">Where to start</span><h2>Find your situation.</h2><p>Prices exclude GST or VAT, and Shopify, theme and app subscriptions.</p></div>
         <div className="guide-table" role="region" aria-label="Services by situation" tabIndex={0}><table><thead><tr><th scope="col">Your situation</th><th scope="col">Start with</th><th scope="col">Price</th><th scope="col">Typical time</th></tr></thead><tbody>{starts.map(s => <tr key={s.href}><td>{s.need}</td><td><Link href={s.href}>{s.label}</Link></td><td>{s.price}</td><td>{s.time}</td></tr>)}</tbody></table></div>
         <p><Link className="context-link" href="/tools/shopify-cost-calculator">Work out a store’s first-year cost →</Link></p><p><Link className="context-link" href="/tools/cro-audit">Already selling? Run the free store audit →</Link></p></section>
-      <section className="content-section" id="ai-media"><div className="section-heading"><span className="eyebrow">Store and images together</span><h2>Why one team helps.</h2></div><div className="detail-grid">{together.map(([title, body]) => <section key={title}><h3>{title}</h3><p>{body}</p></section>)}</div></section>
+      <section className="content-section" id="ai-media"><div className="section-heading"><span className="eyebrow">Store and images together</span><h2>Why one team helps.</h2></div><ul className="process-list">{together.map(([title, body]) => <li key={title}><h3>{title}</h3><p>{body}</p></li>)}</ul></section>
       <section className="content-section"><div className="section-heading"><span className="eyebrow">Selected work</span><h2>Stores where we did both.</h2></div><div className="case-grid content-projects">{projects.map(p => <CaseCard key={p.name} {...p} />)}</div></section>
       <section className="content-section"><div className="section-heading"><span className="eyebrow">How it runs</span><h2>From product list to launch.</h2></div><ol className="process-list">{steps.map(([title, body], i) => <li key={title}><span className="eyebrow">0{i + 1}</span><h3>{title}</h3><p>{body}</p></li>)}</ol></section>
-      <ServiceDirectory />
-      <section className="content-section"><div className="section-heading"><span className="eyebrow">Around the store</span><h2>Also part of the work.</h2></div><div className="detail-grid">{more.map(s => <section key={s.id} id={s.id}><h3>{s.name}</h3><p>{s.description}</p></section>)}</div></section>
+      <section className="content-section"><div className="section-heading"><span className="eyebrow">Around the store</span><h2>Also part of the work.</h2></div><ul className="process-list">{more.map(s => <li key={s.id} id={s.id}><h3>{s.name}</h3><p>{s.description}</p></li>)}</ul></section>
       <section id="collaboration-models" className="content-section"><div className="section-heading"><span className="eyebrow">How we work together</span><h2>One project, or every month.</h2></div><div className="detail-grid"><section><h3>A defined project</h3><p>A clear brief, scope, quote and milestones. A good fit for a store launch, redesign, migration or set of images.</p></section><section><h3>An ongoing collaboration</h3><p>A shared plan for regular improvements, new images or ads, with priorities reviewed together.</p></section></div></section>
       <section className="content-section commercial-faq"><h2>Questions before you start.</h2><div>{faqs.map(([q, a]) => <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></section>
       <ContentCta />
