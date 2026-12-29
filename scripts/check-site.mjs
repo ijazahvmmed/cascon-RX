@@ -79,6 +79,7 @@ for (const path of ['/llms.txt','/llms-full.txt']) {
   assert.ok(response.headers.get('content-type').startsWith('text/plain'));
   const text = await response.text();
   assert.ok(text.includes(canonical+'/services') && !text.includes('cascon.systems'));
+  for (const fact of ['₹60,000 to ₹1,50,000','AED 6,000 to AED 12,000','3 to 5 weeks','https://cal.com/cascon-haw2fz/15min',canonical+'/tools/shopify-cost-calculator',canonical+'/tools/cro-audit']) assert.ok(text.includes(fact),path+' is missing '+fact);
 }
 const careers = await fetch(base+'/careers', {redirect:'manual'});
 assert.equal(careers.status, 301);
