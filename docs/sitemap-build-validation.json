@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-29T10:36:29.113Z",
-  "base": "http://127.0.0.1:43255",
-  "sitemapUrl": "http://127.0.0.1:43255/sitemap.xml",
+  "checkedAt": "2026-12-29T10:59:52.017Z",
+  "base": "http://127.0.0.1:33419",
+  "sitemapUrl": "http://127.0.0.1:33419/sitemap.xml",
   "canonicalSitemapUrl": "https://www.cascondigital.com/sitemap.xml",
   "sitemapStatus": 200,
   "xmlValid": true,
-  "urlCount": 43,
-  "lastmodCount": 43,
+  "urlCount": 44,
+  "lastmodCount": 44,
   "robotsStatus": 200,
   "pages": [
     {
@@ -258,6 +258,13 @@
       "path": "/tools/cro-audit/methodology",
       "status": 200,
       "canonical": "https://www.cascondigital.com/tools/cro-audit/methodology",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/tools/shopify-cost-calculator",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/tools/shopify-cost-calculator",
       "indexable": true,
       "reason": null
     },

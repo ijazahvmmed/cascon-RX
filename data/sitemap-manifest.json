@@ -147,6 +147,10 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/tools/shopify-cost-calculator",
+      "lastModified": "2026-12-29"
+    },
+    {
       "path": "/work",
       "lastModified": "2026-12-29"
     },
@@ -275,11 +279,11 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/services/shopify-development": {
-      "fingerprint": "02c2092ed16835d6bd114f4c5e1fef6fe692fae88c5f446c8ac85ca35e12c59f",
+      "fingerprint": "0fa28e74c2a202cb10be5170cd028c93e66d8ceb3a2b6af9e41f505d2e7e3946",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T10:59:22.290Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "app/services/[slug]/page.tsx"
     },
     "/services/shopify-redesign": {
       "fingerprint": "1e662a7b8d868de96e2eac0cdd9365378c43c9eca4f24473de2b85d4069e2386",
@@ -373,11 +377,11 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/insights/shopify-website-development-cost-india": {
-      "fingerprint": "24d58871ee0e4872364929436256586529e44232b1278165ec669148d30f15ea",
+      "fingerprint": "65eb47dea77ac107ded93ec82f3312bc52604169c5b64076434621873a5e316f",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "sourceModifiedAt": "2026-12-29T10:59:22.290Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "data/insights.ts"
     },
     "/insights/woocommerce-vs-shopify": {
       "fingerprint": "f5c6eaed8a52b6c55da33c4d6a6ce86e3df1f7946ffa5c52cf80946b950c43f0",
@@ -457,10 +461,10 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/insights/shopify-website-development-cost-dubai": {
-      "fingerprint": "c13ffbdf6f3e5b60eb521c62c338199b916241789c946f633ad28daff83f1715",
+      "fingerprint": "26f1920cd42dedb5dc4c3457748ccf1370558a544227d5aec3545f946b886f1e",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:28:09.000Z",
-      "dateBasis": "git-content-commit",
+      "sourceModifiedAt": "2026-12-29T10:59:22.290Z",
+      "dateBasis": "modified-working-tree-source",
       "dateSource": "data/insights.ts"
     },
     "/services/performance-marketing": {
@@ -476,6 +480,13 @@
       "sourceModifiedAt": "2026-12-29T09:28:09.000Z",
       "dateBasis": "git-content-commit",
       "dateSource": "data/insights.ts"
+    },
+    "/tools/shopify-cost-calculator": {
+      "fingerprint": "332e8acfee63c371c5e85cfdaff743fbab1f70d3b8199bea046134911fcb7e52",
+      "lastModified": "2026-12-29",
+      "sourceModifiedAt": "2026-12-29T10:59:22.290Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "app/tools/shopify-cost-calculator/page.tsx"
     }
   },
   "excluded": []

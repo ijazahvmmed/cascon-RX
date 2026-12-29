@@ -218,6 +218,10 @@ export const insights2027: Insight[] = [
         "title": "Ask for an AED first-year total",
         "paragraphs": [
           "Line up the build, content and launch costs with subscriptions, processing fees, fulfillment and maintenance. Ask which services are billed in another currency and whether support and translations renew separately. Record the assumptions about order volume and markets before comparing bids."
+        ],
+        "link": [
+          "Work out your first year with the store cost calculator",
+          "/tools/shopify-cost-calculator"
         ]
       }
     ],
