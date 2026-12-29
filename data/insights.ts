@@ -122,7 +122,8 @@ export const insights: Insight[] = [
               "Payment fees, shipping charges and extra markets"
             ]
           ]
-        }
+        },
+        "link": ["Work out your first year with the store cost calculator", "/tools/shopify-cost-calculator"]
       },
       {
         "id": "quote-checklist",
