@@ -352,55 +352,228 @@ export const insights2027: Insight[] = [
   },
   {
     "slug": "reduce-rto-indian-d2c-brands",
-    "title": "How to Reduce RTO for Indian D2C Brands in 2027",
-    "description": "Reduce return-to-origin costs by tracking which shipments fail delivery, showing realistic promises at checkout and acting quickly on courier exceptions.",
-    "summary": "Reduce return-to-origin costs by tracking which shipments fail delivery, showing realistic promises at checkout and acting quickly on courier exceptions. Measure the impact on contribution and completed orders.",
+    "title": "How to Reduce RTO for D2C Brands in India",
+    "seoTitle": "How to Reduce RTO for D2C Brands in India (2027)",
+    "description": "Typical COD return-to-origin rates in India, why orders come back, what each one costs you, and nine fixes for a Shopify store in the order to try them.",
+    "summary": "Most orders that come back were refused at the door, had a bad address, or never reached the buyer. Fix the address and the first delivery attempt before you restrict cash on delivery.",
     "category": "D2C operations",
     "published": "2026-12-01",
-    "updated": "2026-12-01",
-    "reader": "For Indian D2C operations teams managing prepaid and COD fulfillment.",
+    "updated": "2026-12-29",
+    "reader": "For Indian D2C brands that ship cash on delivery and prepaid orders.",
     "relatedServices": [
-      "shopify-cro"
+      "shopify-cro",
+      "shopify-development"
     ],
     "relatedArticles": [
       "d2c-website-development-cost-india",
-      "ecommerce-conversion-rate-optimization-guide"
+      "ecommerce-conversion-rate-optimization-guide",
+      "shopify-website-development-cost-india"
     ],
     "sections": [
       {
         "id": "baseline",
-        "title": "Measure failed delivery by shipment cohort",
+        "title": "What is a normal RTO rate in India?",
         "paragraphs": [
-          "Return to origin, or RTO, is a shipment sent back to the origin after delivery fails. Track RTO shipments divided by dispatched shipments from the same cohort once delivery outcomes have matured. Record post-delivery customer returns separately. Define how you count reshipments so a repeat attempt is visible and consistently counted.",
-          "Break down failures by postcode cluster, courier, payment method, promised transit time and failure reason. Compare prepaid and COD within similar service areas before changing the checkout rules."
+          "Return to origin, or RTO, is an order that ships and comes back because it was never delivered. Divide the orders that came back by the orders you dispatched in the same week, and wait until all of that week’s deliveries have ended. Keep returns after delivery out of it, because they have different causes.",
+          "Cash on delivery drives most of it. The figures below come from different kinds of sellers, so use the row closest to your business as a rough guide, not a target."
+        ],
+        "table": {
+          "columns": [
+            "Source",
+            "Cash on delivery",
+            "Prepaid",
+            "What it covers"
+          ],
+          "rows": [
+            [
+              "ClickPost, 2026",
+              "37.51% RTO",
+              "5.28% RTO",
+              "D2C brands with 1,000 or more COD shipments"
+            ],
+            [
+              "Meesho prospectus, FY25",
+              "22.30% not delivered",
+              "2.72% not delivered",
+              "All shipped orders on one marketplace"
+            ],
+            [
+              "ClickPost, fashion",
+              "21% to 32% RTO",
+              "Not given",
+              "COD orders, typical band"
+            ],
+            [
+              "ClickPost, beauty",
+              "18% to 27% RTO",
+              "Not given",
+              "COD orders, typical band"
+            ],
+            [
+              "ClickPost, home",
+              "16% to 25% RTO",
+              "Not given",
+              "COD orders, typical band"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "reasons",
+        "title": "Why do orders come back?",
+        "paragraphs": [
+          "ClickPost sorted returned orders by the first thing that went wrong. The shares are ranges across brands, so they don’t add up to 100%."
+        ],
+        "table": {
+          "columns": [
+            "First thing that went wrong",
+            "Share of returned orders",
+            "Where you can fix it"
+          ],
+          "rows": [
+            [
+              "Buyer refused or had no cash",
+              "28% to 38%",
+              "Order confirmation, a clear total, a reason to prepay"
+            ],
+            [
+              "Bad address",
+              "18% to 26%",
+              "Checkout and the call before dispatch"
+            ],
+            [
+              "Buyer couldn’t be reached",
+              "14% to 20%",
+              "Dispatch and delivery messages"
+            ],
+            [
+              "Fake order",
+              "6% to 12%",
+              "Rules for repeat refusals and odd orders"
+            ],
+            [
+              "Courier failed",
+              "5% to 10%",
+              "Courier choice by pin code"
+            ],
+            [
+              "Cancelled after dispatch",
+              "4% to 8%",
+              "Faster dispatch, easy cancelling before it"
+            ],
+            [
+              "Product wasn’t what they expected",
+              "3% to 7%",
+              "Photos, sizes and materials on the product page"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "economics",
+        "title": "What does one returned order cost?",
+        "paragraphs": [
+          "Add the courier’s forward charge, its return charge, packing you can’t reuse and the handling at both ends. Then add stock that comes back damaged and the ad money spent to win the order.",
+          "An example with made-up costs: you ship 1,000 COD orders a month, and each return costs ₹165 in freight, packing and handling. At 30% RTO you lose ₹49,500 a month. At 20% you lose ₹33,000. So a ten-point drop is worth ₹16,500 a month, and that is the most a fix can cost before it stops paying. Put your own numbers in."
         ]
       },
       {
         "id": "confirm",
-        "title": "Prevent avoidable dispatch failures",
+        "title": "Fixes before you dispatch",
         "paragraphs": [
-          "Validate serviceability and estimated delivery before order confirmation. Let shoppers check their address, phone number and landmark. For selected high-risk routes or orders, test a clear confirmation step before dispatch and measure how many legitimate shoppers abandon it."
+          "Start here, because these reach the three biggest causes and don’t turn buyers away."
+        ],
+        "checks": [
+          [
+            "1. Ask for a landmark and check the pin code",
+            "Show whether you deliver there, and by when, before the buyer places the order. Send orders with a very short address back for one more line."
+          ],
+          [
+            "2. Confirm new COD buyers on WhatsApp",
+            "Send the item, the exact cash amount and the delivery day, and ask for one tap to confirm. Hold the order if there’s no reply, then call once."
+          ],
+          [
+            "3. Dispatch sooner",
+            "Buyers change their mind while they wait. Tell buyers who ordered at night which day it will leave."
+          ],
+          [
+            "4. Make prepaid the easier choice",
+            "A small discount, or a COD fee that covers the courier’s charge, moves some buyers. Show the saving in rupees next to the payment options."
+          ]
         ]
       },
       {
         "id": "exceptions",
-        "title": "Resolve delivery exceptions quickly",
+        "title": "Fixes after the first failed attempt",
         "paragraphs": [
-          "Assign a daily owner for courier non-delivery reports. For an unreachable recipient or incomplete address, request the minimum missing information through a permitted contact channel and follow the courier’s reattempt process. Track time from the first exception to the next action and whether the shipment is eventually delivered."
+          "This is where most orders can still be saved. In ClickPost’s data, 20.20% of orders with one failed attempt came back. After two failed attempts it was 45.50%, and after three or more it was 88.50%.",
+          "Delhivery and Shiprocket both describe three attempts before an order goes back. So one person should clear the courier’s failed delivery list, often called the NDR list, every working day."
+        ],
+        "checks": [
+          [
+            "5. Message the buyer the same day",
+            "Ask for a new time, a landmark or another number, then request the next attempt with that detail."
+          ],
+          [
+            "6. Question wrong remarks",
+            "If the buyer says nobody came, send the courier a screenshot. Shiprocket asks for this kind of proof when the reason is wrong."
+          ],
+          [
+            "7. Change courier by pin code",
+            "Compare couriers within the same area and payment type. A courier that is best in Kochi may not be best in Patna."
+          ]
         ]
       },
       {
-        "id": "economics",
-        "title": "Check whether the intervention pays off",
+        "id": "cod-rules",
+        "title": "Limit cash on delivery last, and only where it fails",
         "paragraphs": [
-          "Compare outbound and return freight, handling and losses against delivered contribution. In a sample of 1,000 mature shipments, moving from 140 RTO shipments to 110 avoids 30 returns. At an illustrative ₹180 in avoidable cost per RTO, that is ₹5,400 before confirmation costs or lost sales.",
-          "Run policy changes on a defined cohort and review delivered orders and contribution together. A blanket COD restriction changes both the order mix and the number of customers who can buy."
+          "Turning COD off everywhere cuts returns and orders together. Limit it first for buyers who refused twice, for areas where most COD orders come back, and for high order values.",
+          "On Shopify you can hide, rename or reorder payment options at checkout by rule. The version in Shopify’s own Checkout Blocks app needs Shopify Plus. On other plans, look for an app that does it, and test the rule with a real order before you trust it."
+        ],
+        "checks": [
+          [
+            "8. Hide COD by rule, not for everyone",
+            "Use order value, pin code or a customer tag. Check that prepaid still shows for every buyer."
+          ],
+          [
+            "9. Take part of the payment first",
+            "A small advance on costly items shows the buyer means it. Watch how many orders you lose, not only how many returns you avoid."
+          ]
+        ]
+      },
+      {
+        "id": "measure",
+        "title": "Which number tells you it worked?",
+        "paragraphs": [
+          "Count delivered orders and the money left after freight, not the RTO rate alone. A rate can fall because you turned good buyers away.",
+          "Change one thing at a time, on one group of orders, and compare it with a similar group from the same weeks. Shopify marks COD orders as unpaid until you mark them paid, so don’t read placed COD orders as income."
         ]
       }
     ],
     "sources": [
       [
-        "Shopify cash-on-delivery and manual payments",
+        "ClickPost: RTO statistics for India",
+        "https://www.clickpost.ai/blog/ecommerce-rto-statistics-india"
+      ],
+      [
+        "Upstox: cash on delivery costs and Meesho’s figures",
+        "https://upstox.com/news/upstox-originals/investing/is-cash-on-delivery-quietly-costing-you-more/article-184260"
+      ],
+      [
+        "Delhivery: non-delivery reports",
+        "https://help.delhivery.com/docs/non-delivery-report-ndr"
+      ],
+      [
+        "Shiprocket: processing a failed delivery",
+        "https://support.shiprocket.in/support/solutions/articles/43000617306-shiprocket-app-how-to-process-an-ndr-shipment-"
+      ],
+      [
+        "Shopify: payment method rules in Checkout Blocks",
+        "https://help.shopify.com/en/manual/checkout-settings/checkout-blocks/customizations/payment-methods"
+      ],
+      [
+        "Shopify cash on delivery and manual payments",
         "https://help.shopify.com/en/manual/payments/manual-payments"
       ]
     ]

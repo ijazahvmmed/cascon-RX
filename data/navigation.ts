@@ -19,6 +19,8 @@ export const footerColumns = {
       { href: '/', label: 'Home' },
       { href: '/#faq', label: 'FAQs' },
       { href: '/insights', label: 'Insights' },
+      { href: '/tools/cro-audit', label: 'Free store audit' },
+      { href: '/tools/shopify-cost-calculator', label: 'Store cost calculator' },
       { href: '/about', label: 'About' },
       { href: '/contact', label: 'Contact' },
     ] as NavLink[],
