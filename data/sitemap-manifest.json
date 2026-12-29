@@ -482,9 +482,9 @@
       "dateSource": "data/insights.ts"
     },
     "/tools/shopify-cost-calculator": {
-      "fingerprint": "332e8acfee63c371c5e85cfdaff743fbab1f70d3b8199bea046134911fcb7e52",
+      "fingerprint": "f08e1aa2c71e82f8660029187e69264fa1103557522bb2e71846d9ae543c846c",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T10:59:22.290Z",
+      "sourceModifiedAt": "2026-12-29T11:03:10.042Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "app/tools/shopify-cost-calculator/page.tsx"
     }
