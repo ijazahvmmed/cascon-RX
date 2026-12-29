@@ -289,10 +289,10 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/services/woocommerce-to-shopify": {
-      "fingerprint": "f0836d04ab80c8a4d9c7648db63e8230eeb976687ade365497b8705f9ba0a0b5",
+      "fingerprint": "8294bf26d75ac586d7242bd2509faf31cb19696c0382a871341833af89fddda1",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
+      "sourceModifiedAt": "2026-12-29T10:36:04.308Z",
+      "dateBasis": "modified-working-tree-source",
       "dateSource": "data/commercial-services.ts"
     },
     "/work/bagus": {

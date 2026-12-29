@@ -317,6 +317,41 @@ export const commercialServices: CommercialService[] = [
         ]
       },
       {
+        "eyebrow": "Plugins to apps",
+        "title": "What replaces your WooCommerce plugins.",
+        "intro": "Some jobs are covered by Shopify itself or by its own free apps. Others need a paid app, a rebuild or a decision to drop them. This is a starting point, checked against Shopify’s pages in December 2026. We go through your full plugin list before we quote.",
+        "items": [
+          [
+            "Product bundles",
+            "Shopify Bundles is free and makes fixed bundles and multipacks. If shoppers build their own box today, check whether you need another app."
+          ],
+          [
+            "Subscriptions",
+            "Shopify Subscriptions is free and handles weekly, monthly and yearly renewals. Confirm that your payment provider accepts repeat charges in your country before you rely on it."
+          ],
+          [
+            "Filters and search",
+            "Shopify Search & Discovery is free and covers filters, search results and related products. Large catalogues need clean product data first."
+          ],
+          [
+            "Wholesale prices",
+            "Basic, Grow and Advanced plans include company profiles, payment terms, volume pricing and up to three B2B catalogues. Deposits, partial payments and unlimited catalogues need Shopify Plus."
+          ],
+          [
+            "Extra checkout fields",
+            "Apps that change the information, shipping or payment steps work only on Shopify Plus. On other plans, ask for the detail on the product or cart page."
+          ],
+          [
+            "Languages",
+            "Shopify Translate & Adapt is free. The theme still has to support right-to-left text for Arabic, and someone should read the translation."
+          ],
+          [
+            "Reviews",
+            "Choose the reviews app early. Test that it brings over your old reviews with their dates and photos before you commit."
+          ]
+        ]
+      },
+      {
         "eyebrow": "Pricing & timelines",
         "title": "Typical migration price and timeline.",
         "pricing": true,
@@ -429,6 +464,18 @@ export const commercialServices: CommercialService[] = [
       [
         "Shopify’s WooCommerce migration guidance",
         "https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce"
+      ],
+      [
+        "Shopify’s own apps and prices",
+        "https://apps.shopify.com/partners/shopify"
+      ],
+      [
+        "B2B features on each Shopify plan",
+        "https://changelog.shopify.com/posts/key-b2b-features-now-available-on-non-plus-plans"
+      ],
+      [
+        "Checkout changes and Shopify Plus",
+        "https://shopify.dev/docs/api/checkout-ui-extensions/latest"
       ],
       [
         "Shopify URL redirect limitations",
