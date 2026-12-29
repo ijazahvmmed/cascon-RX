@@ -14,7 +14,7 @@ export const LOCATIONS = {
   coventry: {
     label: 'Dubai',
     address: 'Office #2220, 22nd Floor, Tower Plaza\nSheikh Zayed Road, Dubai\nUnited Arab Emirates',
-    mapUrl: 'https://goo.gl/maps/CyJdFtbyL9QZ12Sk8',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=The+Tower+Plaza+Sheikh+Zayed+Road+Dubai',
     phone: '+971 54 747 5998',
   },
   bangalore: {
