@@ -17,3 +17,4 @@
 .guide-table td a{text-decoration:underline;text-underline-offset:3px}
 .related-content{row-gap:32px}
 .insight-list{row-gap:26px}
+@media(max-width:640px){.stack-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.stack-table tr{display:block;padding-block:18px;border-bottom:1px solid #0a0a0a20}.stack-table td{display:block;padding:2px 0;border:0;color:#535353}.stack-table td:first-child{font-size:17px;color:#0a0a0a;margin-bottom:4px}.stack-table td a{color:#0a0a0a}}
