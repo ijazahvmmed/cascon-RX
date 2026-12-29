@@ -13,8 +13,8 @@ export const metadata = pageMetadata('/services', 'Shopify Stores and AI Product
 
 const starts: { need: string; label: string; href: string; price: string; time: string }[] = [
   { need: 'You need a first store', label: 'Shopify development', href: '/services/shopify-development', price: 'From ₹60,000 in India or AED 6,000 in the UAE', time: '3 to 5 weeks' },
-  { need: 'Your store looks dated or is hard to edit', label: 'Shopify redesign', href: '/services/shopify-redesign', price: 'Quoted after a review of the store', time: 'Agreed in the quote' },
-  { need: 'You get visits but few orders', label: 'Shopify CRO', href: '/services/shopify-cro', price: 'Free audit tool, then quoted by scope', time: 'Agreed in the quote' },
+  { need: 'Your store looks dated or is hard to edit', label: 'Shopify redesign', href: '/services/shopify-redesign', price: 'Quoted after a review of the store', time: 'Timing agreed in the quote' },
+  { need: 'You get visits but few orders', label: 'Shopify CRO', href: '/services/shopify-cro', price: 'Free audit tool, then quoted by scope', time: 'Timing agreed in the quote' },
   { need: 'You sell on WooCommerce', label: 'WooCommerce to Shopify', href: '/services/woocommerce-to-shopify', price: 'Most moves in India: ₹40,000 to ₹2,00,000', time: '2 to 6 weeks' },
   { need: 'Your product pictures are weak or don’t match', label: 'AI product photography', href: '/services/ai-product-photography', price: 'Quoted once we’ve seen your photos', time: 'A sample first, then the set' },
   { need: 'You need product videos for the store or ads', label: 'AI video production', href: '/services/ai-video-production', price: 'Quoted from the story and length', time: 'A storyboard first, then the film' },

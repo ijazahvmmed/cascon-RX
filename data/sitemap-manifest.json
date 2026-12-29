@@ -237,9 +237,9 @@
       "dateSource": "lib/links.ts"
     },
     "/services": {
-      "fingerprint": "644e926cf0092c75b52a05b1c16e085051bc77417c30e0cb98501255d2740b0b",
+      "fingerprint": "fabff737d5043042504b3e07ca2d70cc5b89e2e5363ca04c83a050799395a544",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T11:10:29.608Z",
+      "sourceModifiedAt": "2026-12-29T11:16:15.181Z",
       "dateBasis": "modified-working-tree-source",
       "dateSource": "app/services/page.tsx"
     },
