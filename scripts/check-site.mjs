@@ -34,7 +34,12 @@ for (const path of paths) {
   if(path.startsWith('/insights/')) {const article=schemas.find(s=>s['@type']==='Article');assert.ok(article);assert.equal(article.author['@id'],canonical+'/#organization');}
   if(path.startsWith('/work/')) assert.ok(schemas.some(s=>s['@type']==='CreativeWork'));
 
-  if (path === '' || path === '/services') {
+  if (path === '/services') {
+    assert.ok(!schemas.some(s => s['@type'] === 'FAQPage'), '/services should not repeat the homepage FAQ');
+    assert.equal(schemas.find(s => s['@type'] === 'ItemList').itemListElement.length, 7);
+    assert.ok(/₹60,000/.test(document) && /AED 6,000/.test(document), '/services needs the published starting prices');
+  }
+  if (path === '') {
     const faq = schemas.find(s => s['@type'] === 'FAQPage');
     assert.equal(faq.mainEntity.length, 6);
     assert.equal((document.match(/<details class="faq-item">/g) || []).length, 6);
