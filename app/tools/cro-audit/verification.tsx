@@ -32,7 +32,7 @@ export default function Verification({sitekey, onToken}: {sitekey: string; onTok
 
   return <div className={styles.verification} data-state={state}>
     <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
-      onReady={() => setReady(true)} onError={() => setState('error')} />
+      strategy="lazyOnload" onReady={() => setReady(true)} onError={() => setState('error')} />
     <span className={styles.verificationStatus} role="status">
       {state === 'verified' ? 'Visitor verified' : state === 'interactive' ? 'Complete the visitor check to scan'
         : state === 'error' ? 'Visitor check unavailable. Refresh to try again.' : 'Checking your browser…'}

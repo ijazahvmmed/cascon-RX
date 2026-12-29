@@ -10,7 +10,7 @@ export const serviceMenu: { title: string; items: { label: string; href: string;
 {label:'AI video production',href:'/services/ai-video-production',icon:'sparkles'},
 {label:'Content strategy',href:'/services#content-strategy',icon:'content'}]},
 {title:'Reach & growth',items:[
-{label:'Performance marketing',href:'/services#performance-marketing',icon:'megaphone'},
+{label:'Performance marketing',href:'/services/performance-marketing',icon:'megaphone'},
 {label:'SEO & AEO',href:'/services#seo-aeo',icon:'search'},
 {label:'Automation',href:'/services#automation',icon:'workflow'}]},
 ];

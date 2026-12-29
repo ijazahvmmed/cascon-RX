@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-26T09:35:52.250Z",
-  "base": "http://127.0.0.1:53758",
-  "sitemapUrl": "http://127.0.0.1:53758/sitemap.xml",
+  "checkedAt": "2026-12-29T10:30:40.612Z",
+  "base": "http://127.0.0.1:37797",
+  "sitemapUrl": "http://127.0.0.1:37797/sitemap.xml",
   "canonicalSitemapUrl": "https://www.cascondigital.com/sitemap.xml",
   "sitemapStatus": 200,
   "xmlValid": true,
-  "urlCount": 31,
-  "lastmodCount": 31,
+  "urlCount": 43,
+  "lastmodCount": 43,
   "robotsStatus": 200,
   "pages": [
     {
@@ -59,9 +59,58 @@
       "reason": null
     },
     {
+      "path": "/insights/ai-search-optimization-shopify",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/ai-search-optimization-shopify",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/insights/d2c-website-development-cost-india",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/d2c-website-development-cost-india",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/insights/ecommerce-conversion-rate-optimization-guide",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/ecommerce-conversion-rate-optimization-guide",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/insights/ecommerce-ux-trends",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/ecommerce-ux-trends",
+      "indexable": true,
+      "reason": null
+    },
+    {
       "path": "/insights/how-long-to-build-shopify-store",
       "status": 200,
       "canonical": "https://www.cascondigital.com/insights/how-long-to-build-shopify-store",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/insights/how-to-choose-shopify-development-agency",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/how-to-choose-shopify-development-agency",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/insights/indian-shopify-storefronts-50-store-study",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/indian-shopify-storefronts-50-store-study",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/insights/reduce-rto-indian-d2c-brands",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/reduce-rto-indian-d2c-brands",
       "indexable": true,
       "reason": null
     },
@@ -80,9 +129,23 @@
       "reason": null
     },
     {
+      "path": "/insights/shopify-website-development-cost-dubai",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/shopify-website-development-cost-dubai",
+      "indexable": true,
+      "reason": null
+    },
+    {
       "path": "/insights/shopify-website-development-cost-india",
       "status": 200,
       "canonical": "https://www.cascondigital.com/insights/shopify-website-development-cost-india",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/insights/uae-shopify-product-pages-study",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/insights/uae-shopify-product-pages-study",
       "indexable": true,
       "reason": null
     },
@@ -125,6 +188,13 @@
       "path": "/services/ai-video-production",
       "status": 200,
       "canonical": "https://www.cascondigital.com/services/ai-video-production",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/services/performance-marketing",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/services/performance-marketing",
       "indexable": true,
       "reason": null
     },
@@ -174,6 +244,20 @@
       "path": "/shopify-agency/kerala",
       "status": 200,
       "canonical": "https://www.cascondigital.com/shopify-agency/kerala",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/tools/cro-audit",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/tools/cro-audit",
+      "indexable": true,
+      "reason": null
+    },
+    {
+      "path": "/tools/cro-audit/methodology",
+      "status": 200,
+      "canonical": "https://www.cascondigital.com/tools/cro-audit/methodology",
       "indexable": true,
       "reason": null
     },

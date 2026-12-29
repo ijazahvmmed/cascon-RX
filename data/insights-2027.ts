@@ -118,7 +118,7 @@ export const insights2027: Insight[] = [
   {
     "slug": "ecommerce-ux-trends",
     "title": "Ecommerce UX Trends to Test in 2027",
-    "description": "Test four changes against your own store data in 2027.",
+    "description": "Four ecommerce UX changes worth testing in 2027, how to tell whether each one suits your store, and what to measure before you keep it.",
     "summary": "Test four changes against your own store data in 2027. Start with mobile discovery, variant clarity, delivery information and product media that answers a purchase question.",
     "category": "Ecommerce design",
     "published": "2026-12-01",
@@ -183,7 +183,8 @@ export const insights2027: Insight[] = [
     ],
     "relatedArticles": [
       "shopify-website-development-cost-india",
-      "how-to-choose-shopify-development-agency"
+      "how-to-choose-shopify-development-agency",
+      "uae-shopify-product-pages-study"
     ],
     "sections": [
       {
@@ -295,7 +296,7 @@ export const insights2027: Insight[] = [
   {
     "slug": "ecommerce-conversion-rate-optimization-guide",
     "title": "Ecommerce Conversion Rate Optimization Guide for 2027",
-    "description": "Run CRO as a repeatable programme.",
+    "description": "How to run conversion rate optimisation as a monthly routine: find the drop-off, pick one fix, measure it fairly and record what you learned.",
     "summary": "Run CRO as a repeatable programme. Establish a baseline, pick a measurable customer problem and evaluate each change against revenue, margin and other outcomes that matter to the business.",
     "category": "Ecommerce growth",
     "published": "2026-12-01",

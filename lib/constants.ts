@@ -8,13 +8,15 @@ export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || '144415000
 
 export const SOCIAL = {
   instagram: 'https://www.instagram.com/wearecascon',
+  sortlist: 'https://www.sortlist.com/agency/cascon-digital-labs',
+  designrush: 'https://www.designrush.com/agency/profile/cascon-digital-labs',
 };
 
 export const LOCATIONS = {
   coventry: {
     label: 'Dubai',
     address: 'Office #2220, 22nd Floor, Tower Plaza\nSheikh Zayed Road, Dubai\nUnited Arab Emirates',
-    mapUrl: 'https://goo.gl/maps/CyJdFtbyL9QZ12Sk8',
+    mapUrl: 'https://www.google.com/maps/search/?api=1&query=The+Tower+Plaza+Sheikh+Zayed+Road+Dubai',
     phone: '+971 54 747 5998',
   },
   bangalore: {

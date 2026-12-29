@@ -1,5 +1,6 @@
 import { benchmarkInsight } from './benchmark-insight';
 import { insights2027 } from './insights-2027';
+import { uaeInsight } from './uae-insight';
 
 export interface InsightSection {
   id: string;
@@ -42,6 +43,7 @@ export interface Insight {
 }
 
 export const insights: Insight[] = [
+  uaeInsight,
   ...insights2027,
   benchmarkInsight,
   {
@@ -313,7 +315,7 @@ export const insights: Insight[] = [
     "title": "Shopify vs WooCommerce in 2027",
     "seoTitle": "Shopify vs WooCommerce in 2027",
     "summary": "Compare who will operate the store, which capabilities you need and what each setup costs over time. Shopify can reduce hosting work. WooCommerce can suit teams that need WordPress and control their hosting and extension stack.",
-    "description": "Compare who will operate the store, which capabilities you need and what each setup costs over time. Shopify can reduce hosting work. WooCommerce can suit teams that need WordPress and control their hosting and extension stack.",
+    "description": "Shopify or WooCommerce in 2027? Compare who runs the store, what each setup costs over time and when keeping WooCommerce is the better choice.",
     "category": "Platform choice",
     "relatedServices": [
       "woocommerce-to-shopify",

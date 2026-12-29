@@ -15,7 +15,7 @@ export const organizationSchema = {
   '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE_URL}/#organization`,
   name: SITE_NAME, alternateName: 'Cascon', url: SITE_URL, logo: `${SITE_URL}/cascon-black.png`, email: CONTACT_EMAIL,
   description: 'Shopify development, conversion rate optimization, AI media production, performance marketing, automation, SEO and AEO for ecommerce brands in India and the UAE.',
-  sameAs: [SOCIAL.instagram], areaServed: ['India', 'United Arab Emirates'],
+  sameAs: Object.values(SOCIAL), areaServed: ['India', 'United Arab Emirates'],
   address: [
     { '@type': 'PostalAddress', streetAddress: 'No. 33, 4th Floor, 1st Main, Ganganagar Gramatana, HMT Layout, CBI Road', addressLocality: 'Bangalore', postalCode: '560032', addressCountry: 'IN' },
     { '@type': 'PostalAddress', streetAddress: 'Office #2220, 22nd Floor, Tower Plaza, Sheikh Zayed Road', addressLocality: 'Dubai', addressCountry: 'AE' },

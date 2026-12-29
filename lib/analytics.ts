@@ -2,6 +2,28 @@ export type SourceType = 'organic-search' | 'ai-referral' | 'other-referral' | '
 
 const AI_REFERRER_HOST = /^(?:[a-z0-9-]+\.)*(?:chatgpt\.com|chat\.openai\.com|perplexity\.ai|claude\.ai|gemini\.google\.com|grok\.com|copilot\.microsoft\.com|copilot\.com)$/i;
 
+// Coarse engine label for AI referrals, so ChatGPT and Perplexity visits can be told apart.
+const AI_ENGINES: [RegExp, string][] = [
+  [/(^|\.)(chatgpt\.com|chat\.openai\.com)$/i, 'chatgpt'], [/(^|\.)perplexity\.ai$/i, 'perplexity'], [/(^|\.)claude\.ai$/i, 'claude'],
+  [/(^|\.)gemini\.google\.com$/i, 'gemini'], [/(^|\.)(copilot\.microsoft\.com|copilot\.com)$/i, 'copilot'], [/(^|\.)grok\.com$/i, 'grok'],
+];
+export function aiEngine(referrer: string, search = ''): string {
+  const hosts = [new URLSearchParams(search).get('utm_source') ?? ''];
+  try { hosts.push(new URL(referrer).hostname); } catch { /* No referrer. */ }
+  return AI_ENGINES.find(([pattern]) => hosts.some(host => pattern.test(host)))?.[1] ?? 'none';
+}
+
+// Adds the page a visitor wrote from to the visible WhatsApp text, so the enquiry can be traced to a page.
+export function whatsappHref(href: string, path: string, site: string): string {
+  try {
+    const url = new URL(href);
+    if (url.hostname !== 'wa.me' || !/^\/[a-z0-9/-]*$/i.test(path)) return href;
+    const text = url.searchParams.get('text') ?? '';
+    if (text.includes(site)) return href;
+    return `${url.origin}${url.pathname}?text=${encodeURIComponent(`${text}\n\nPage: ${site}${path === '/' ? '' : path}`.trim())}`;
+  } catch { return href; }
+}
+
 export function sourceType(referrer: string, search = ''): SourceType {
   const params = new URLSearchParams(search);
   if (['gclid','gbraid','wbraid','msclkid'].some(key => params.has(key))) return 'paid-campaign';

@@ -10,7 +10,7 @@ function harness(host,production=true) {
     useRef(initial) { const id=cursor++; if(!(id in slots))slots[id]={current:initial}; return slots[id]; },
     useEffect(callback,deps) { const id=cursor++; const old=slots[id]; if(!old || deps.some((v,i)=>!Object.is(v,old.deps[i]))){slots[id]={deps};pending.push(()=>{old?.cleanup?.();slots[id].cleanup=callback();});} },
   };
-  class Element { constructor(href='',dataset={}){this.href=href;this.dataset=dataset;} closest(selector){return selector==='a[href]' ? this : null;} getAttribute(){return this.href;} }
+  class Element { constructor(href='',dataset={}){this.href=href;this.dataset=dataset;} closest(selector){return selector==='a[href]' ? this : null;} getAttribute(){return this.href;} hasAttribute(name){return name==='data-cro-booking' && Boolean(this.dataset.croBooking);} }
   class Details extends Element { constructor(open){super();this.open=open;} closest(){return true;} querySelector(){return {firstChild:{textContent:'What does Cascon do?'}};} }
   const modules = {
     react: hooks, 'react/jsx-runtime': {jsx:(type,props)=>({type,props}),jsxs:(type,props)=>({type,props})},
