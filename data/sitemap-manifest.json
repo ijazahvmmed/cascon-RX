@@ -191,11 +191,11 @@
       "dateSource": "lib/seo.ts"
     },
     "": {
-      "fingerprint": "277874e9243abb784974269ac4c945f4c07867b3ee3d3a380b9f89353240955a",
+      "fingerprint": "6b3f4e40e3421fd7244f4d7fe9e7f95aefed72a125595fa653d69d273955c289",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
+      "sourceModifiedAt": "2026-12-29T09:39:37.000Z",
       "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "dateSource": "data/faqs.ts"
     },
     "/clients": {
       "fingerprint": "7dafe56ce17f731689dfd2ba928a43fd1cd9e4d9b13a8e0e6649f8e272ce8112",
@@ -233,11 +233,11 @@
       "dateSource": "lib/seo.ts"
     },
     "/services": {
-      "fingerprint": "937c0a738ed8e7dfed55f9a9589393fcb45090cd85e724eea20b4d833d57e75c",
+      "fingerprint": "0773e51a742ddfc8bdde460301e4387323eefb3f8812f7fbf703e5dc25ed5e99",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
+      "sourceModifiedAt": "2026-12-29T09:39:37.000Z",
       "dateBasis": "git-content-commit",
-      "dateSource": "data/commercial-services.ts"
+      "dateSource": "data/faqs.ts"
     },
     "/insights/shopify-cro-audit-methodology": {
       "fingerprint": "2796cd7e28896869612d9306f217a33276e8880e451217ecb54618b93ca3c9fc",
