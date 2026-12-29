@@ -9,4 +9,16 @@ assert.equal(sourceType('', '?utm_source=chatgpt.com&utm_medium=cpc'), 'paid-cam
 assert.equal(sourceType('https://copilot.com/'), 'ai-referral');
 assert.equal(sourceType('https://chat.openai.com/'), 'ai-referral');
 assert.equal(sourceType('https://chatgpt.com.evil.example/', '?utm_source=chatgpt.com.evil.example'), 'other-referral');
+{
+  const { aiEngine, whatsappHref } = load('lib/analytics.ts');
+  assert.equal(aiEngine('https://chatgpt.com/'), 'chatgpt');
+  assert.equal(aiEngine('', '?utm_source=chatgpt.com'), 'chatgpt');
+  assert.equal(aiEngine('https://www.perplexity.ai/search'), 'perplexity');
+  assert.equal(aiEngine('https://notchatgpt.com/'), 'none');
+  assert.equal(aiEngine(''), 'none');
+  const wa = whatsappHref('https://wa.me/9100000?text=Hi', '/shopify-agency/dubai', 'www.example.com');
+  assert.equal(new URL(wa).searchParams.get('text'), 'Hi\n\nPage: www.example.com/shopify-agency/dubai');
+  assert.equal(whatsappHref(wa, '/contact', 'www.example.com'), wa);
+  assert.equal(whatsappHref('https://evil.example/?text=Hi', '/contact', 'www.example.com'), 'https://evil.example/?text=Hi');
+}
 (async()=>{assert.equal((await sitemapFn()).length,0);const config=(await import('../next.config.mjs')).default;const before=process.env.SITE_INDEXABLE;try{process.env.SITE_INDEXABLE='false';const headers=await config.headers();assert.ok(headers[0].headers.some(h=>h.key==='X-Robots-Tag'&&h.value.includes('noindex')));}finally{if(before===undefined)delete process.env.SITE_INDEXABLE;else process.env.SITE_INDEXABLE=before;}console.log('PASS preview indexability policy, crawler restrictions, header policy and privacy-conscious intent classification');})().catch(error=>{console.error(error);process.exitCode=1;});
