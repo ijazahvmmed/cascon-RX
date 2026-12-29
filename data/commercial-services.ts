@@ -83,7 +83,8 @@ export const commercialServices: CommercialService[] = [
       "shopify-website-development-cost-india",
       "how-long-to-build-shopify-store",
       "3d-virtual-showroom-shopify",
-      "indian-shopify-storefronts-50-store-study"
+      "indian-shopify-storefronts-50-store-study",
+      "shopify-website-development-cost-dubai"
     ],
     "sources": [
       [
@@ -251,7 +252,9 @@ export const commercialServices: CommercialService[] = [
     ],
     "insights": [
       "shopify-cro-audit-methodology",
-      "shopify-redesign-vs-cro"
+      "shopify-redesign-vs-cro",
+      "shopify-website-development-cost-india",
+      "shopify-website-development-cost-dubai"
     ],
     "sources": [
       [
@@ -417,7 +420,9 @@ export const commercialServices: CommercialService[] = [
     ],
     "insights": [
       "woocommerce-to-shopify-migration-checklist",
-      "woocommerce-vs-shopify"
+      "woocommerce-vs-shopify",
+      "shopify-website-development-cost-india",
+      "shopify-website-development-cost-dubai"
     ],
     "sources": [
       [

@@ -8,6 +8,8 @@ export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || '144415000
 
 export const SOCIAL = {
   instagram: 'https://www.instagram.com/wearecascon',
+  sortlist: 'https://www.sortlist.com/agency/cascon-digital-labs',
+  designrush: 'https://www.designrush.com/agency/profile/cascon-digital-labs',
 };
 
 export const LOCATIONS = {
