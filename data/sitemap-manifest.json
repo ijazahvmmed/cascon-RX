@@ -454,10 +454,10 @@
       "dateSource": "data/commercial-services.ts"
     },
     "/insights/reduce-rto-indian-d2c-brands": {
-      "fingerprint": "03a22b7b6e4b14996d756d382280895fe84e51ed1de4b4c963c67454b9de6272",
+      "fingerprint": "2257fd7cba49b2289c9a065e3c134ce106a59e10f6a4a85d790665074e040e48",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T11:23:50.205Z",
-      "dateBasis": "modified-working-tree-source",
+      "sourceModifiedAt": "2026-12-29T11:24:33.000Z",
+      "dateBasis": "git-content-commit",
       "dateSource": "data/insights-2027.ts"
     },
     "/insights/shopify-website-development-cost-dubai": {
