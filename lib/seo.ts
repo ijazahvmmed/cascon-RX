@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { SITE_URL, SITE_NAME, CONTACT_EMAIL, SOCIAL } from './constants';
+import { SITE_URL, SITE_NAME, CONTACT_EMAIL, FOUNDED_YEAR, SOCIAL } from './constants';
 
 export function pageMetadata(path: string, title: string, description: string, options: { image?: string; article?: { publishedTime?: string; modifiedTime?: string; authors?: string[] } } = {}): Metadata {
   const image = options.image ? { url: options.image } : { url: '/opengraph-image', width: 1200, height: 630 };
@@ -13,7 +13,7 @@ export function pageMetadata(path: string, title: string, description: string, o
 
 export const organizationSchema = {
   '@context': 'https://schema.org', '@type': 'Organization', '@id': `${SITE_URL}/#organization`,
-  name: SITE_NAME, alternateName: 'Cascon', url: SITE_URL, logo: `${SITE_URL}/cascon-black.png`, email: CONTACT_EMAIL,
+  name: SITE_NAME, alternateName: 'Cascon', url: SITE_URL, logo: `${SITE_URL}/cascon-black.png`, email: CONTACT_EMAIL, foundingDate: FOUNDED_YEAR,
   description: 'Shopify development, conversion rate optimization, AI media production, performance marketing, automation, SEO and AEO for ecommerce brands in India and the UAE.',
   sameAs: Object.values(SOCIAL), areaServed: ['India', 'United Arab Emirates'],
   address: [

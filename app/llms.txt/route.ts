@@ -3,7 +3,7 @@ import { commercialServices } from '@/data/commercial-services';
 import { cityPages } from '@/data/locations';
 import { projectProfiles } from '@/data/project-profiles';
 import { insights } from '@/data/insights';
-import { SITE_URL, CONTACT_EMAIL, CAL_LINK, CAL_LABEL, WHATSAPP_URL } from '@/lib/constants';
+import { SITE_URL, CONTACT_EMAIL, FOUNDED_YEAR, CAL_LINK, CAL_LABEL, WHATSAPP_URL } from '@/lib/constants';
 import { MARKETS, SCOPES, STARTER_WEEKS, range } from '@/lib/store-cost';
 import { services } from '@/data/services';
 import { allWorkCards } from '@/data/work';
@@ -15,6 +15,7 @@ export function GET() {
 
 Cascon Digital provides services to ecommerce brands.
 Canonical website: ${SITE_URL}
+Founded: ${FOUNDED_YEAR}
 Business email: ${CONTACT_EMAIL}
 ${CAL_LABEL}: ${CAL_LINK}
 India phone: +91 82816 63376
