@@ -16,6 +16,8 @@ for (const path of paths) {
   for (const match of document.matchAll(/<(?:img|image)[^>]+(?:src|href)="([^"]+)"/g)) imageUrls.add(match[1].replaceAll('&amp;', '&'));
   assert.ok(!/Antigravity|Pause motion|Resume motion/i.test(document), path + ' contains a removed element');
   assert.ok(document.includes('https://wa.me/918281663376?text='), path + ' needs the WhatsApp contact link');
+  assert.ok(/<a [^>]*href="https:\/\/cal\.com\/cascon-haw2fz\/15min"[^>]*>Book a 15-minute call/.test(document), path + ' needs a booking link that says what it is');
+  assert.ok(!document.includes('Work with us'), path + ' still hides the booking link behind a vague name');
   if (['', '/work', '/clients'].includes(path)) for (const name of ['Finewares', 'WearSlept', 'Lumy Dates', 'Citysky Builders']) assert.ok(document.includes(name), path + ' missing ' + name);
   const title = document.match(/<title>(.*?)<\/title>/)?.[1];
   assert.ok(title && !titles.has(title), path + ' needs a unique title');
@@ -42,6 +44,8 @@ for (const path of paths) {
   if (path === '') {
     const faq = schemas.find(s => s['@type'] === 'FAQPage');
     assert.equal(faq.mainEntity.length, 6);
+    const open = document.replace(/<details\b[\s\S]*?<\/details>/g, '').replace(/<!-- -->/g, '');
+    for (const fact of ['₹60,000 to ₹1,50,000', 'AED 6,000 to AED 12,000', '3 to 5 weeks']) assert.ok(open.includes(fact), 'Home needs ' + fact + ' outside the closed questions');
     assert.equal((document.match(/<details class="faq-item">/g) || []).length, 6);
   }
   for (const schema of schemas) assert.ok(!JSON.stringify(schema).includes('cascon.systems'));
@@ -75,6 +79,7 @@ for (const path of ['/llms.txt','/llms-full.txt']) {
   assert.ok(response.headers.get('content-type').startsWith('text/plain'));
   const text = await response.text();
   assert.ok(text.includes(canonical+'/services') && !text.includes('cascon.systems'));
+  for (const fact of ['₹60,000 to ₹1,50,000','AED 6,000 to AED 12,000','3 to 5 weeks','https://cal.com/cascon-haw2fz/15min',canonical+'/tools/shopify-cost-calculator',canonical+'/tools/cro-audit']) assert.ok(text.includes(fact),path+' is missing '+fact);
 }
 const careers = await fetch(base+'/careers', {redirect:'manual'});
 assert.equal(careers.status, 301);

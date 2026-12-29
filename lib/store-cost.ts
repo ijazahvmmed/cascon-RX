@@ -4,8 +4,10 @@ export type Market = 'india' | 'uae';
 export type Scope = 'starter' | 'growth' | 'custom';
 export type Plan = 'basic' | 'grow' | 'advanced';
 
+export const STARTER_WEEKS = '3 to 5 weeks';
+
 export const SCOPES: Record<Scope, { name: string; body: string }> = {
-  starter: { name: 'Starter store', body: 'A configured theme, up to about 100 products, payment, delivery and launch checks. Typically 3 to 5 weeks.' },
+  starter: { name: 'Starter store', body: `A configured theme, up to about 100 products, payment, delivery and launch checks. Typically ${STARTER_WEEKS}.` },
   growth: { name: 'Growth store', body: 'Custom sections, up to about 1,000 products, reviews, email flows and analytics. Typically 6 to 10 weeks.' },
   custom: { name: 'Custom build', body: 'Custom development, links to stock or accounting systems, or wholesale prices. Scoped after a call.' },
 };
