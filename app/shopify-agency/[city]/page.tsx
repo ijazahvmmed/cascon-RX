@@ -9,7 +9,7 @@ import CaseCard from '@/components/CaseCard';
 import PricingTiers from '@/components/PricingTiers';
 import JsonLd from '@/components/JsonLd';
 import { pageMetadata, webPageSchema } from '@/lib/seo';
-import { SITE_URL, SITE_NAME, LOCATIONS, CONTACT_EMAIL } from '@/lib/constants';
+import { SITE_URL, SITE_NAME, LOCATIONS, CONTACT_EMAIL, CAL_LINK, CAL_LABEL } from '@/lib/constants';
 
 export function generateStaticParams() { return cityPages.map(c => ({ city: c.slug })); }
 async function getCity(params: Promise<{ city: string }>) { const { city } = await params; const page = cityPages.find(c => c.slug === city); if (!page) notFound(); return page; }
@@ -37,7 +37,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
         <PricingTiers tiers={c.tiers} currencies={c.currencies} autoDetect={false} />
         {c.pricingGuide && <p className="city-note"><Link className="context-link" href={c.pricingGuide.href}>{c.pricingGuide.label} →</Link></p>}
       </section>
-      <section className="content-section input-section"><div><span className="eyebrow">{office ? 'Visit us' : 'How we work'}</span><h2>{office ? `Our ${c.city} office.` : `Working with ${c.region} teams.`}</h2></div>{office ? <address className="city-office"><p>{office.address.split('\n').map(line => <span key={line}>{line}<br /></span>)}</p><p><a href={'tel:' + office.phone.replace(/\s/g, '')}>{office.phone}</a><br /><a href={'mailto:' + CONTACT_EMAIL}>{CONTACT_EMAIL}</a></p><a className="context-link" href={office.mapUrl} target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></address> : <div className="city-office"><p>{c.officeNote}</p><Link className="context-link" href="/contact">Book a call with the team →</Link></div>}</section>
+      <section className="content-section input-section"><div><span className="eyebrow">{office ? 'Visit us' : 'How we work'}</span><h2>{office ? `Our ${c.city} office.` : `Working with ${c.region} teams.`}</h2></div>{office ? <address className="city-office"><p>{office.address.split('\n').map(line => <span key={line}>{line}<br /></span>)}</p><p><a href={'tel:' + office.phone.replace(/\s/g, '')}>{office.phone}</a><br /><a href={'mailto:' + CONTACT_EMAIL}>{CONTACT_EMAIL}</a></p><a className="context-link" href={office.mapUrl} target="_blank" rel="noopener noreferrer">Open in Google Maps ↗</a></address> : <div className="city-office"><p>{c.officeNote}</p><a className="context-link" href={CAL_LINK} target="_blank" rel="noopener noreferrer">{CAL_LABEL} ↗</a></div>}</section>
       <section className="content-section commercial-faq"><h2>Questions from {c.city} brands.</h2><div>{c.faqs.map(([q, a]) => <details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></section>
       <section className="content-section related-content"><div><h2>Services for {c.city}.</h2>{c.services.map(slug => { const s = commercialServices.find(v => v.slug === slug)!; return <Link key={slug} href={'/services/' + slug}>{s.name} →</Link>; })}</div><div><h2>Other locations.</h2>{cityPages.filter(v => v.slug !== c.slug).map(v => <Link key={v.slug} href={'/shopify-agency/' + v.slug}>{v.title} →</Link>)}</div></section>
       <ContentCta /></div>

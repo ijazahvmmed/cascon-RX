@@ -16,6 +16,8 @@ for (const path of paths) {
   for (const match of document.matchAll(/<(?:img|image)[^>]+(?:src|href)="([^"]+)"/g)) imageUrls.add(match[1].replaceAll('&amp;', '&'));
   assert.ok(!/Antigravity|Pause motion|Resume motion/i.test(document), path + ' contains a removed element');
   assert.ok(document.includes('https://wa.me/918281663376?text='), path + ' needs the WhatsApp contact link');
+  assert.ok(/<a [^>]*href="https:\/\/cal\.com\/cascon-haw2fz\/15min"[^>]*>Book a 15-minute call/.test(document), path + ' needs a booking link that says what it is');
+  assert.ok(!document.includes('Work with us'), path + ' still hides the booking link behind a vague name');
   if (['', '/work', '/clients'].includes(path)) for (const name of ['Finewares', 'WearSlept', 'Lumy Dates', 'Citysky Builders']) assert.ok(document.includes(name), path + ' missing ' + name);
   const title = document.match(/<title>(.*?)<\/title>/)?.[1];
   assert.ok(title && !titles.has(title), path + ' needs a unique title');
