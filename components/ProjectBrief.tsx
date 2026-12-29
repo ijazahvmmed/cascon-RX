@@ -33,13 +33,13 @@ export default function ProjectBrief() {
     else window.open(`${WHATSAPP_URL.split('?')[0]}?text=${encodeURIComponent(lines)}`, '_blank', 'noopener');
   };
   return <section className={`shell ${styles.brief}`} id="brief" aria-labelledby="brief-title">
-    <div><span className="eyebrow">Project brief</span><h2 id="brief-title">Tell us what you need.</h2><p>Four quick answers. We put them into a message for you to check and send.</p></div>
+    <div><span className="eyebrow">Project brief</span><h2 id="brief-title">Tell us what you need.</h2><p>A few quick answers. We put them into a message for you to check and send.</p></div>
     <form onSubmit={submit} noValidate>
       <label>Your name<input name="name" autoComplete="name" maxLength={80} required /></label>
-      <label>Brand or store link <small>optional</small><input name="brand" autoComplete="organization" maxLength={160} /></label>
+      <label><span>Brand or store link <small>optional</small></span><input name="brand" autoComplete="organization" maxLength={160} /></label>
       <label>What do you need?<select name="need" defaultValue="" required><option value="" disabled>Choose one</option>{NEEDS.map(([id, label]) => <option key={id} value={id}>{label}</option>)}</select></label>
       <label>How did you hear about us?<select name="heard" defaultValue="" required><option value="" disabled>Choose one</option>{HEARD.map(([id, label]) => <option key={id} value={id}>{label}</option>)}</select></label>
-      <label className={styles.wide}>Anything else? <small>optional</small><textarea name="details" rows={3} maxLength={900} placeholder="Products, launch date, budget range or the problem you want solved" /></label>
+      <label className={styles.wide}><span>Anything else? <small>optional</small></span><textarea name="details" rows={3} maxLength={900} placeholder="Products, launch date, budget range or the problem you want solved" /></label>
       <div className={`${styles.wide} ${styles.actions}`}>
         <button type="submit" value="whatsapp" className="pill-button"><Icon name="whatsapp" />Continue in WhatsApp</button>
         <button type="submit" value="email" className="pill-button pill-outline"><Icon name="mail" />Continue by email</button>

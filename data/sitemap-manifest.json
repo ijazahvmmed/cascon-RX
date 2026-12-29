@@ -212,11 +212,11 @@
       "dateSource": "lib/seo.ts"
     },
     "/contact": {
-      "fingerprint": "3303793ca64cd725f6da319d3dc40df4329c828436dcd3b863741ec421a9a7b2",
+      "fingerprint": "7421e5c4b93513f520793595767f7e5defe1282f76f69f04238ff7b12034e2e2",
       "lastModified": "2026-12-29",
-      "sourceModifiedAt": "2026-12-29T09:17:24.000Z",
-      "dateBasis": "git-content-commit",
-      "dateSource": "lib/constants.ts"
+      "sourceModifiedAt": "2026-12-29T10:30:02.911Z",
+      "dateBasis": "modified-working-tree-source",
+      "dateSource": "components/ProjectBrief.tsx"
     },
     "/insights": {
       "fingerprint": "5d696d29ed475fde57a0bde1cc124c2f158670b26508211f069934026341d2d4",
